@@ -14,7 +14,8 @@ import {
   Activity,
   Stethoscope,
   BookOpen,
-  Phone
+  Phone,
+  MessageCircle
 } from 'lucide-react'
 import { conditions } from '../../data/conditions'
 import { treatments } from '../../data/treatments'
@@ -795,14 +796,25 @@ export default function Navbar() {
 
           {/* ──────────────── Right CTA Button ──────────────── */}
           <div className="hidden sm:flex items-center shrink-0">
-            <a
-              href={`tel:${currentBranch?.phone ? currentBranch.phone.replace(/[^0-9+]/g, '') : '+919146036559'}`}
-              className="inline-flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-full text-xs font-semibold tracking-wide text-white bg-[#064C3B] hover:bg-[#073D32] active:scale-[0.98] transition-all duration-200 shadow-sm shadow-[#064C3B]/20 cursor-pointer whitespace-nowrap shrink-0"
-            >
-              <Phone className="w-3.5 h-3.5 text-white/90 shrink-0" />
-              <span className="whitespace-nowrap">Call Us for Appointment</span>
-              <span className="text-white/80 shrink-0">→</span>
-            </a>
+            <div className="flex items-center gap-2">
+              <a
+                href={`tel:${currentBranch?.phone ? currentBranch.phone.replace(/[^0-9+]/g, '') : '+919146036559'}`}
+                className="inline-flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-full text-xs font-semibold tracking-wide text-white bg-[#064C3B] hover:bg-[#073D32] active:scale-[0.98] transition-all duration-200 shadow-sm shadow-[#064C3B]/20 cursor-pointer whitespace-nowrap shrink-0"
+              >
+                <Phone className="w-3.5 h-3.5 text-white/90 shrink-0" />
+                <span className="whitespace-nowrap">Call Now</span>
+              </a>
+              <a
+                href={`https://wa.me/${(currentBranch?.whatsapp || '+919146036559').replace(/[^0-9]/g, '')}?text=Hello%20Dr.%20Jha%2C%20I%20would%20like%20to%20book%20an%20appointment.`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-3.5 py-2.5 rounded-full text-xs font-semibold tracking-wide text-white bg-[#25D366] hover:bg-[#1DA851] active:scale-[0.98] transition-all duration-200 shadow-sm cursor-pointer whitespace-nowrap shrink-0"
+                aria-label="Chat on WhatsApp"
+              >
+                <MessageCircle className="w-3.5 h-3.5" />
+                <span>WhatsApp</span>
+              </a>
+            </div>
           </div>
 
           {/* ──────────────── Mobile Controls (Hamburger ONLY) ──────────────── */}
@@ -1091,15 +1103,26 @@ export default function Navbar() {
 
             {/* Call Us for Appointment CTA */}
             <div className="pt-2">
-              <a
-                href={`tel:${currentBranch?.phone ? currentBranch.phone.replace(/[^0-9+]/g, '') : '+919146036559'}`}
-                onClick={() => setMobileMenuOpen(false)}
-                className="w-full flex items-center justify-center gap-2 px-5 py-3 rounded-full text-sm font-semibold text-white bg-[#064C3B] hover:bg-[#073D32] shadow-md shadow-[#064C3B]/20"
-              >
-                <Phone className="w-4 h-4" />
-                <span>Call Us for Appointment</span>
-                <ArrowRight className="w-4 h-4" />
-              </a>
+              <div className="grid grid-cols-2 gap-2">
+                <a
+                  href={`tel:${currentBranch?.phone ? currentBranch.phone.replace(/[^0-9+]/g, '') : '+919146036559'}`}
+                  onClick={() => setMobileMenuOpen(false)}
+                  className="w-full flex items-center justify-center gap-2 px-3 py-3 rounded-full text-sm font-semibold text-white bg-[#064C3B] hover:bg-[#073D32] shadow-md shadow-[#064C3B]/20"
+                >
+                  <Phone className="w-4 h-4" />
+                  <span>Call Now</span>
+                </a>
+                <a
+                  href={`https://wa.me/${(currentBranch?.whatsapp || '+919146036559').replace(/[^0-9]/g, '')}?text=Hello%20Dr.%20Jha%2C%20I%20would%20like%20to%20book%20an%20appointment.`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => setMobileMenuOpen(false)}
+                  className="w-full flex items-center justify-center gap-2 px-3 py-3 rounded-full text-sm font-semibold text-white bg-[#25D366] hover:bg-[#1DA851] shadow-md"
+                >
+                  <MessageCircle className="w-4 h-4" />
+                  <span>WhatsApp</span>
+                </a>
+              </div>
             </div>
           </div>
         )}

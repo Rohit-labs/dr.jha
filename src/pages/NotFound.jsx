@@ -2,7 +2,7 @@ import React from 'react'
 import { Link } from 'react-router-dom'
 import PageContainer from '../components/layout/PageContainer'
 import SEO from '../components/common/SEO'
-import { ArrowLeft, Home, MapPin, Search } from 'lucide-react'
+import { Home, MapPin, Search } from 'lucide-react'
 
 export default function NotFound() {
   return (

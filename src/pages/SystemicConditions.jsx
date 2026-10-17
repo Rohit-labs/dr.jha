@@ -16,10 +16,7 @@ import {
   Sparkles,
   Stethoscope,
   ChevronRight,
-  HeartPulse,
-  Wind,
-  Flower2,
-  Apple
+  HeartPulse
 } from 'lucide-react'
 
 export default function SystemicConditions() {

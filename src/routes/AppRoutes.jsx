@@ -19,6 +19,7 @@ import OrthopaedicConditions from '../pages/OrthopaedicConditions'
 import SystemicConditions from '../pages/SystemicConditions'
 import SpecializedConditions from '../pages/SpecializedConditions'
 import NotFound from '../pages/NotFound'
+import NicheLanding from '../pages/NicheLanding'
 
 export default function AppRoutes() {
   return (
@@ -30,6 +31,9 @@ export default function AppRoutes() {
       <Route path="/mira-road" element={<BranchHome branchSlug="mira-road" />} />
       <Route path="/vasai" element={<BranchHome branchSlug="vasai" />} />
       <Route path="/surat" element={<BranchHome branchSlug="surat" />} />
+      <Route path="/neuro-rehab-mira-road" element={<NicheLanding slug="neuro-rehab-mira-road" />} />
+      <Route path="/acupuncture-mira-road" element={<NicheLanding slug="acupuncture-mira-road" />} />
+      <Route path="/stroke-recovery-mira-road" element={<NicheLanding slug="stroke-recovery-mira-road" />} />
 
       {/* 3. All Locations Directory / Selector Page */}
       <Route path="/locations" element={<LocationSelector />} />

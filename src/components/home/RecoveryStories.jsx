@@ -4,8 +4,7 @@ import {
   Activity,
   ClipboardList,
   HeartHandshake,
-  TrendingUp,
-  Quote
+  TrendingUp
 } from 'lucide-react'
 
 /* ──────────────── Botanical Background Silhouettes ──────────────── */

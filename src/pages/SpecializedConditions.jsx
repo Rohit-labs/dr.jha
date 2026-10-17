@@ -16,12 +16,7 @@ import {
   Sparkles,
   Stethoscope,
   ChevronRight,
-  Eye,
-  Smile,
-  Heart,
-  UserCheck,
-  TrendingUp,
-  Feather
+  TrendingUp
 } from 'lucide-react'
 
 export default function SpecializedConditions() {

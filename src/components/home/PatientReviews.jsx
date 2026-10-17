@@ -1,5 +1,5 @@
-import React from 'react'
-import { Star, ExternalLink, MapPin, CheckCircle, ShieldCheck } from 'lucide-react'
+import React, { useState } from 'react'
+import { Star, ExternalLink, MapPin, CheckCircle, ShieldCheck, ChevronLeft, ChevronRight } from 'lucide-react'
 import { reviewsData } from '../../data/reviews'
 
 export default function PatientReviews({ branch }) {
@@ -9,6 +9,7 @@ export default function PatientReviews({ branch }) {
 
   // Combine all reviews into a unified array for 2-column small cards layout
   const allReviews = [featuredReview, ...supportingReviews]
+  const [activeIndex, setActiveIndex] = useState(0)
 
   // If a branch is specified, prioritize branch reviews at top
   const displayReviews = branch?.reviews?.length
@@ -27,6 +28,9 @@ export default function PatientReviews({ branch }) {
         ...allReviews.filter((r) => r.branch?.toLowerCase() !== branch?.name?.toLowerCase()),
       ].slice(0, 12)
     : allReviews
+  const visibleReviews = displayReviews.length > 2
+    ? [displayReviews[activeIndex % displayReviews.length], displayReviews[(activeIndex + 1) % displayReviews.length]]
+    : displayReviews
 
   const getInitials = (name) => {
     if (!name) return 'PT'
@@ -62,6 +66,16 @@ export default function PatientReviews({ branch }) {
                 Verified Google Reviews
               </span>
             </div>
+            {displayReviews.length > 2 && (
+              <div className="flex items-center gap-2 self-start lg:self-auto">
+                <button type="button" onClick={() => setActiveIndex((index) => (index - 1 + displayReviews.length) % displayReviews.length)} className="w-10 h-10 rounded-full border border-stone-300 flex items-center justify-center hover:border-[#064C3B] hover:text-[#064C3B]" aria-label="Previous review">
+                  <ChevronLeft className="w-4 h-4" />
+                </button>
+                <button type="button" onClick={() => setActiveIndex((index) => (index + 1) % displayReviews.length)} className="w-10 h-10 rounded-full border border-stone-300 flex items-center justify-center hover:border-[#064C3B] hover:text-[#064C3B]" aria-label="Next review">
+                  <ChevronRight className="w-4 h-4" />
+                </button>
+              </div>
+            )}
 
             <h2
               id="reviews-heading"
@@ -79,9 +93,9 @@ export default function PatientReviews({ branch }) {
 
         {/* ═══════════ 2. REVIEWS GRID (2 REVIEWS PER ROW) ═══════════ */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6 mt-8 sm:mt-10">
-          {displayReviews.map((review) => (
+          {visibleReviews.map((review, index) => (
             <a
-              key={review.id}
+              key={`${review.id}-${activeIndex}-${index}`}
               href={review.googleUrl || googleReviewsUrl}
               target="_blank"
               rel="noopener noreferrer"
@@ -179,5 +193,4 @@ export default function PatientReviews({ branch }) {
     </section>
   )
 }
-
 

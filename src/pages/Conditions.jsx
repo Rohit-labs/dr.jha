@@ -18,7 +18,6 @@ import {
   MessageSquare,
   ShieldCheck,
   Stethoscope,
-  Filter,
   BookOpen,
   Award
 } from 'lucide-react'

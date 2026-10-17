@@ -62,6 +62,34 @@ export const resources = [
         content: 'Whenever discomfort prevents you from sitting through a work meeting, lifting everyday objects, climbing stairs without hesitation, or enjoying sports, early intervention prevents secondary compensatory imbalances from developing.'
       }
     ]
+  },
+  {
+    slug: 'how-to-choose-best-physio-mira-road',
+    title: 'How to Choose the Best Physiotherapist in Mira Road',
+    category: 'LOCAL GUIDE',
+    readTime: '7 min read',
+    date: 'Updated October 2026',
+    pageTitle: 'How to Choose the Best Physiotherapist in Mira Road | Dr. Jha Centre',
+    metaDescription: 'A practical Mira Road guide to checking physiotherapy credentials, assessment quality, treatment fit, clinic access, and follow-up care.',
+    summary: 'Use this practical checklist to compare physiotherapy clinics in Mira Road and choose care that is qualified, transparent, and matched to your goals.',
+    sections: [
+      {
+        heading: 'Start with the assessment, not a promise',
+        content: 'A good clinic should ask about your symptoms, medical history, movement limits, goals, and any warning signs before recommending treatment. Be cautious of guaranteed cure claims or a one-size-fits-all package.'
+      },
+      {
+        heading: 'Check credentials and experience',
+        content: 'Look for a qualified physiotherapist, clear areas of clinical experience, and a treatment plan that explains what will happen in each phase. For neurological recovery, ask specifically about gait, balance, functional, and caregiver-informed rehabilitation.'
+      },
+      {
+        heading: 'Compare access and continuity',
+        content: 'Choose a clinic you can reach consistently in Mira Road, with clear appointment hours, a direct contact number, and follow-up guidance you can use between sessions. Consistent practice is often more valuable than a single passive treatment.'
+      },
+      {
+        heading: 'Ask what progress will be measured',
+        content: 'Your plan should connect treatment to meaningful outcomes such as walking tolerance, range of movement, strength, pain-related activity limits, or confidence with daily tasks. Ask how and when progress will be reviewed.'
+      }
+    ]
   }
 ]
 

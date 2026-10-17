@@ -8,8 +8,7 @@ import {
   Sparkles,
   ChevronRight,
   CheckCircle2,
-  Activity,
-  Shield
+  Activity
 } from 'lucide-react'
 
 export default function ConditionDiscovery({ branch }) {

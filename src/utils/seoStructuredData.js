@@ -20,7 +20,7 @@ export const SOCIAL_PROFILES = [
  */
 export const CLINIC_ORGANIZATION = {
   '@context': 'https://schema.org',
-  '@type': ['MedicalBusiness', 'MedicalClinic'],
+  '@type': ['LocalBusiness', 'MedicalBusiness', 'MedicalClinic'],
   '@id': `${BASE_URL}/#organization`,
   'name': 'Dr Jha Physiotherapy & Acupuncture Centre',
   'alternateName': ['Dr. Jha Physiotherapy', 'Dr. Jha Healthcare Centre', 'Dr Jha Health Hub'],
@@ -64,7 +64,7 @@ export const CLINIC_ORGANIZATION = {
   ],
   'department': [
     {
-      '@type': 'MedicalClinic',
+      '@type': ['LocalBusiness', 'MedicalClinic'],
       '@id': `${BASE_URL}/mira-road#clinic`,
       'name': 'Dr Jha Physiotherapy Flagship Centre - Mira Road',
       'url': `${BASE_URL}/mira-road`,
@@ -94,7 +94,7 @@ export const CLINIC_ORGANIZATION = {
       ]
     },
     {
-      '@type': 'MedicalClinic',
+      '@type': ['LocalBusiness', 'MedicalClinic'],
       '@id': `${BASE_URL}/vasai#clinic`,
       'name': 'Dr Jha Physiotherapy & Acupuncture - Vasai Centre',
       'url': `${BASE_URL}/vasai`,
@@ -124,7 +124,7 @@ export const CLINIC_ORGANIZATION = {
       ]
     },
     {
-      '@type': 'MedicalClinic',
+      '@type': ['LocalBusiness', 'MedicalClinic'],
       '@id': `${BASE_URL}/surat#clinic`,
       'name': 'Dr Jha Physiotherapy & Acupuncture - Surat Regional Centre',
       'url': `${BASE_URL}/surat`,
@@ -212,7 +212,7 @@ export function createBranchClinicSchema(branch) {
   const branchId = `${branchUrl}#clinic`
 
   const branchClinicEntity = {
-    '@type': 'MedicalClinic',
+    '@type': ['LocalBusiness', 'MedicalClinic'],
     '@id': branchId,
     'name': `Dr. Jha Physiotherapy & Acupuncture Centre - ${branch.name}`,
     'alternateName': `Dr. Jha Clinic ${branch.name}`,

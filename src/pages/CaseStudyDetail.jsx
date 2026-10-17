@@ -13,7 +13,6 @@ import {
   TrendingUp,
   Phone,
   ArrowRight,
-  Quote,
   ShieldCheck
 } from 'lucide-react'
 

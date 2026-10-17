@@ -6,7 +6,7 @@ import Breadcrumbs from '../components/common/Breadcrumbs'
 import { events } from '../data/events'
 import { useBranchContext } from '../context/BranchContext'
 import { CLINIC_ORGANIZATION, createBreadcrumbSchema, BASE_URL } from '../utils/seoStructuredData'
-import { Calendar, ArrowRight, Bell, Sparkles } from 'lucide-react'
+import { Calendar, ArrowRight, Sparkles } from 'lucide-react'
 
 export default function Events() {
   const { currentBranch } = useBranchContext()

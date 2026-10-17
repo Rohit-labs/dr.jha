@@ -16,8 +16,7 @@ import {
   Sparkles,
   Stethoscope,
   ChevronRight,
-  Bone,
-  Flame
+  Bone
 } from 'lucide-react'
 
 export default function OrthopaedicConditions() {
