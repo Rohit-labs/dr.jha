@@ -17,8 +17,8 @@ export const branches = [
     tag: 'Flagship Centre',
     headline: 'Physiotherapy & Acupuncture in Mira Road',
     heroTitle: {
-      line1: 'Move Without Limits.',
-      line2: 'Live With Confidence.'
+      line1: 'Dr. Jha Physiotherapy',
+      line2: 'Best Physiotherapist in Mira Road'
     },
     city: 'Mira Road East, Thane',
     state: 'Maharashtra',
@@ -147,8 +147,8 @@ export const branches = [
     tag: 'Clinical Centre',
     headline: 'Physiotherapy & Acupuncture in Vasai',
     heroTitle: {
-      line1: 'Heal With Purpose.',
-      line2: 'Move With Freedom.'
+      line1: 'Dr. Jha Physiotherapy',
+      line2: 'Best Physiotherapist in Vasai'
     },
     city: 'Vasai West, Palghar',
     state: 'Maharashtra',
@@ -268,8 +268,8 @@ export const branches = [
     tag: 'Regional Centre',
     headline: 'Physiotherapy & Acupuncture in Surat',
     heroTitle: {
-      line1: 'Restore Your Movement.',
-      line2: 'Reclaim Your Life.'
+      line1: 'Dr. Jha Physiotherapy',
+      line2: 'Best Physiotherapist in Surat'
     },
     city: 'Vesu, Surat',
     state: 'Gujarat',

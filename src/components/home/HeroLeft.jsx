@@ -1,114 +1,36 @@
-import { useState, useRef, useEffect } from 'react'
-import { Link, useNavigate } from 'react-router-dom'
-import { Phone, Search, ArrowRight, X } from 'lucide-react'
-import { conditions } from '../../data/conditions'
-import { treatments } from '../../data/treatments'
-import { branches } from '../../data/branches'
-import { resources } from '../../data/resources'
-
-// Searchable database across all primary care domains
-const heroSearchIndex = [
-  ...conditions.map((c) => ({
-    title: c.name,
-    category: 'Condition',
-    description: c.shortDescription || c.overview?.slice(0, 80) + '...',
-    href: `/conditions/${c.slug}`,
-  })),
-  ...treatments.map((t) => ({
-    title: t.name,
-    category: 'Treatment',
-    description: t.shortDescription || t.overview?.slice(0, 80) + '...',
-    href: `/treatments/${t.slug}`,
-  })),
-  ...branches.map((b) => ({
-    title: `${b.name} Clinic`,
-    category: 'Branch',
-    description: `${b.headline} • ${b.address}`,
-    href: `/${b.slug}`,
-  })),
-  ...resources.map((r) => ({
-    title: r.title,
-    category: 'Blog',
-    description: r.summary || '',
-    href: `/blogs/${r.slug}`,
-  })),
-]
-
-const popularTags = [
-  { name: 'Back Pain',        href: '/conditions/back-pain' },
-  { name: 'Sciatica',         href: '/conditions/sciatica' },
-  { name: 'Knee Pain',        href: '/conditions/knee-pain' },
-  { name: 'Neck Pain',        href: '/conditions/neck-pain' },
-  { name: 'Frozen Shoulder',  href: '/conditions/frozen-shoulder' },
-  { name: "Bell's Palsy",     href: '/conditions/bells-palsy' },
-  { name: 'Vertigo',          href: '/conditions/vertigo' },
-  { name: 'Sports Injury',    href: '/conditions/sports-injuries' },
-  { name: "Parkinson's",      href: '/conditions/parkinsons' },
-  { name: 'Plantar Fasciitis',href: '/conditions/plantar-fasciitis' },
-]
+import React from 'react'
+import { Phone, Instagram, Facebook } from 'lucide-react'
 
 export default function HeroLeft({ branch }) {
-  const navigate = useNavigate()
-  const [searchQuery, setSearchQuery] = useState('')
-  const [showDropdown, setShowDropdown] = useState(false)
-  const searchRef = useRef(null)
-
   const branchHeroHeadings = {
     'mira-road': {
-      line1: 'Move Without Limits.',
-      line2: 'Live With Confidence.',
+      line1: 'Dr. Jha Physiotherapy',
+      line2: 'Best Physiotherapist in Mira Road',
     },
     'surat': {
-      line1: 'Restore Your Movement.',
-      line2: 'Reclaim Your Life.',
+      line1: 'Dr. Jha Physiotherapy',
+      line2: 'Best Physiotherapist in Surat',
     },
     'vasai': {
-      line1: 'Heal With Purpose.',
-      line2: 'Move With Freedom.',
+      line1: 'Dr. Jha Physiotherapy',
+      line2: 'Best Physiotherapist in Vasai',
     },
   }
 
   const heroHeading =
     branch?.heroTitle ||
     (branch?.slug && branchHeroHeadings[branch.slug.toLowerCase()]) || {
-      line1: 'Move Better.',
-      line2: 'Live Fuller.',
+      line1: 'Dr. Jha Physiotherapy',
+      line2: 'Best Physiotherapist in Mira Road',
     }
 
-  const filteredResults = searchQuery.trim()
-    ? heroSearchIndex.filter((item) => {
-        const q = searchQuery.toLowerCase()
-        return (
-          item.title.toLowerCase().includes(q) ||
-          item.description.toLowerCase().includes(q) ||
-          item.category.toLowerCase().includes(q)
-        )
-      }).slice(0, 5)
-    : []
+  const instagramUrl =
+    branch?.socials?.instagram ||
+    'https://www.instagram.com/drjhaphysiotherapy?igsi=dmgxdGJ1ejhsNnJq'
 
-  const handleSearchSubmit = (e) => {
-    e.preventDefault()
-    if (!searchQuery.trim()) return
-
-    if (filteredResults.length > 0) {
-      navigate(filteredResults[0].href)
-      setShowDropdown(false)
-    } else {
-      navigate('/conditions')
-      setShowDropdown(false)
-    }
-  }
-
-  // Close dropdown on outside click
-  useEffect(() => {
-    const handleClickOutside = (event) => {
-      if (searchRef.current && !searchRef.current.contains(event.target)) {
-        setShowDropdown(false)
-      }
-    }
-    document.addEventListener('mousedown', handleClickOutside)
-    return () => document.removeEventListener('mousedown', handleClickOutside)
-  }, [])
+  const facebookUrl =
+    branch?.socials?.facebook ||
+    'https://www.facebook.com/Drjhahealthlab?rdid=mqnpl0d79hohRlkY&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F17mFYS6bCK%2F#'
 
   return (
     <div className="flex flex-col justify-center space-y-6 sm:space-y-7 max-w-xl lg:max-w-2xl">
@@ -125,11 +47,11 @@ export default function HeroLeft({ branch }) {
       </div>
 
       {/* Main Heading */}
-      <h1 className="space-y-1 sm:space-y-1.5">
-        <span className="block font-serif text-[34px] min-[400px]:text-[38px] sm:text-[44px] md:text-5xl lg:text-[52px] xl:text-[58px] font-bold text-[#26332F] tracking-tight leading-[1.12] whitespace-normal sm:whitespace-nowrap">
+      <h1 className="space-y-1 sm:space-y-2">
+        <span className="block font-serif text-[30px] min-[400px]:text-[34px] sm:text-[40px] md:text-[46px] lg:text-[46px] xl:text-[54px] font-bold text-[#26332F] tracking-tight leading-[1.14]">
           {heroHeading.line1}
         </span>
-        <span className="block font-serif italic text-[34px] min-[400px]:text-[38px] sm:text-[44px] md:text-5xl lg:text-[52px] xl:text-[58px] font-bold text-[#064C3B] tracking-tight leading-[1.12] whitespace-normal sm:whitespace-nowrap">
+        <span className="block font-serif italic text-[26px] min-[400px]:text-[28px] sm:text-[34px] md:text-[38px] lg:text-[38px] xl:text-[44px] font-bold text-[#064C3B] tracking-tight leading-[1.16]">
           {heroHeading.line2}
         </span>
       </h1>
@@ -140,108 +62,6 @@ export default function HeroLeft({ branch }) {
           ? `Expert physiotherapy, rehabilitation and acupuncture care in ${branch.name}.`
           : 'Expert physiotherapy, rehabilitation and acupuncture care for a healthier, stronger and pain-free you.'}
       </p>
-
-      {/* Hero Search Bar */}
-      <div ref={searchRef} className="relative w-full pt-1">
-        <form
-          onSubmit={handleSearchSubmit}
-          className="w-full relative flex items-center bg-white rounded-full p-1.5 sm:p-2 pl-5 sm:pl-6 border border-stone-200/90 shadow-[0_8px_30px_rgb(0,0,0,0.06)] hover:border-stone-300 focus-within:border-[#064C3B] focus-within:ring-4 focus-within:ring-[#064C3B]/10 transition-all duration-200"
-        >
-          <Search className="w-5 h-5 text-stone-400 shrink-0 mr-3" />
-          <input
-            type="text"
-            value={searchQuery}
-            onChange={(e) => {
-              setSearchQuery(e.target.value)
-              setShowDropdown(true)
-            }}
-            onFocus={() => setShowDropdown(true)}
-            placeholder="What condition or symptom are you experiencing?"
-            className="w-full bg-transparent text-stone-800 placeholder:text-stone-400 text-sm sm:text-[15px] focus:outline-none font-normal"
-            aria-label="Search conditions and treatments"
-          />
-          {searchQuery && (
-            <button
-              type="button"
-              onClick={() => {
-                setSearchQuery('')
-                setShowDropdown(false)
-              }}
-              className="p-1.5 rounded-full text-stone-400 hover:text-stone-700 hover:bg-stone-100 mr-1.5 transition-colors cursor-pointer"
-              aria-label="Clear search"
-            >
-              <X className="w-4 h-4" />
-            </button>
-          )}
-          <button
-            type="submit"
-            aria-label="Search care options"
-            className="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-[#064C3B] hover:bg-[#073D32] text-white flex items-center justify-center shrink-0 transition-all duration-200 active:scale-95 shadow-md shadow-[#064C3B]/25 cursor-pointer"
-          >
-            <ArrowRight className="w-5 h-5" />
-          </button>
-        </form>
-
-        {/* Live Search Results Dropdown */}
-        {showDropdown && searchQuery.trim().length > 0 && (
-          <div className="absolute left-0 right-0 top-full mt-2 bg-[#FCFBF7] border border-[#DCDDD5] rounded-2xl shadow-xl shadow-stone-900/10 p-2 z-40 overflow-hidden animate-in fade-in zoom-in-95 duration-150">
-            {filteredResults.length > 0 ? (
-              <div className="divide-y divide-stone-200/60 max-h-64 overflow-y-auto">
-                {filteredResults.map((item, idx) => (
-                  <Link
-                    key={idx}
-                    to={item.href}
-                    onClick={() => {
-                      setShowDropdown(false)
-                      setSearchQuery('')
-                    }}
-                    className="flex items-center justify-between p-2.5 rounded-xl hover:bg-[#F4F2EC] transition-colors group cursor-pointer"
-                  >
-                    <div className="pr-3">
-                      <span className="text-xs sm:text-[13px] font-semibold text-stone-900 group-hover:text-[#064C3B] transition-colors block">
-                        {item.title}
-                      </span>
-                      <p className="text-[11px] text-stone-500 line-clamp-1 mt-0.5">
-                        {item.description}
-                      </p>
-                    </div>
-                    <span className="text-[10px] font-bold tracking-wider px-2 py-0.5 rounded-full bg-stone-200/80 text-stone-700 shrink-0">
-                      {item.category}
-                    </span>
-                  </Link>
-                ))}
-              </div>
-            ) : (
-              <div className="p-4 text-center">
-                <p className="text-xs text-stone-600">
-                  No direct care options found for "{searchQuery}".
-                </p>
-                <Link
-                  to="/conditions"
-                  onClick={() => setShowDropdown(false)}
-                  className="text-xs text-[#064C3B] hover:underline font-semibold mt-1 inline-block"
-                >
-                  Explore all conditions we treat →
-                </Link>
-              </div>
-            )}
-          </div>
-        )}
-
-        {/* Popular Tags */}
-        <div className="flex flex-wrap items-center gap-2 pt-2.5 text-xs">
-          <span className="font-semibold text-stone-700 mr-1">Popular:</span>
-          {popularTags.map((tag) => (
-            <Link
-              key={tag.name}
-              to={tag.href}
-              className="px-3 py-1.5 rounded-full border border-stone-300/70 bg-[#FCFBF7]/90 hover:bg-white text-stone-600 hover:text-stone-900 hover:border-[#064C3B]/40 hover:text-[#064C3B] active:scale-[0.98] transition-all cursor-pointer font-medium"
-            >
-              {tag.name}
-            </Link>
-          ))}
-        </div>
-      </div>
 
       {/* Primary Action Buttons */}
       <div className="flex flex-wrap items-center gap-3 pt-2">
@@ -280,6 +100,38 @@ export default function HeroLeft({ branch }) {
           <span>WhatsApp Us</span>
         </a>
       </div>
+
+      {/* Social Links as per Branch */}
+      {(instagramUrl || facebookUrl) && (
+        <div className="flex flex-wrap items-center gap-2.5 pt-1">
+          <span className="text-xs font-semibold text-stone-500">Connect:</span>
+          {instagramUrl && (
+            <a
+              href={instagramUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`Follow Dr. Jha on Instagram (${branch?.name || 'Clinic'})`}
+              className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-semibold text-stone-700 bg-white/90 hover:bg-white border border-stone-300/80 hover:border-[#E1306C]/50 hover:text-[#E1306C] active:scale-95 transition-all duration-200 shadow-xs hover:shadow-sm cursor-pointer"
+            >
+              <Instagram className="w-3.5 h-3.5 text-[#E1306C]" />
+              <span>Instagram</span>
+            </a>
+          )}
+
+          {facebookUrl && (
+            <a
+              href={facebookUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`Follow Dr. Jha on Facebook (${branch?.name || 'Clinic'})`}
+              className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-semibold text-stone-700 bg-white/90 hover:bg-white border border-stone-300/80 hover:border-[#1877F2]/50 hover:text-[#1877F2] active:scale-95 transition-all duration-200 shadow-xs hover:shadow-sm cursor-pointer"
+            >
+              <Facebook className="w-3.5 h-3.5 text-[#1877F2]" />
+              <span>Facebook</span>
+            </a>
+          )}
+        </div>
+      )}
     </div>
   )
 }
