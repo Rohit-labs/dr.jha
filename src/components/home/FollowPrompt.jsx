@@ -26,7 +26,7 @@ export default function FollowPrompt() {
 
     const handleScroll = () => {
       const scrollableHeight = document.documentElement.scrollHeight - window.innerHeight
-      const threshold = Math.max(0, scrollableHeight * 0.4)
+      const threshold = Math.min(450, Math.max(0, scrollableHeight * 0.4))
       if (window.scrollY > 0 && window.scrollY >= threshold) {
         setIsOpen(true)
         window.removeEventListener('scroll', handleScroll)
@@ -71,7 +71,7 @@ export default function FollowPrompt() {
 
   return (
     <aside
-      className="follow-prompt-enter fixed bottom-3 right-3 z-40 w-fit max-w-[64vw] rounded-2xl border border-white/50 bg-[#FCFBF7]/95 p-3 text-left text-[#26332F] shadow-xl backdrop-blur-md sm:bottom-4 sm:right-4 sm:max-w-[40vw] sm:p-4 lg:max-w-[24vw]"
+      className="follow-prompt-enter fixed bottom-3 right-3 z-40 w-fit max-w-[64vw] rounded-2xl border-2 border-[#26332F] bg-[#FCFBF7]/95 p-3 text-left text-[#26332F] shadow-xl backdrop-blur-md sm:bottom-4 sm:right-4 sm:max-w-[40vw] sm:p-4 lg:max-w-[24vw]"
       role="region"
       aria-label="Follow Dr. Jha"
     >
