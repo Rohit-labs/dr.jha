@@ -9,24 +9,48 @@ export default function FollowPrompt() {
   const location = useLocation()
   const { currentBranch } = useBranchContext()
   const [isOpen, setIsOpen] = useState(false)
+  const [isFooterVisible, setIsFooterVisible] = useState(false)
   const branchKey = currentBranch?.slug || 'mira-road'
   const storageKey = `drjha_follow_prompt_seen_${branchKey}`
   const isHomeRoute = HOME_ROUTES.includes(location.pathname)
 
   useEffect(() => {
-    if (!isHomeRoute) {
-      setIsOpen(false)
-      return
-    }
+    setIsOpen(false)
+    if (!isHomeRoute) return
 
     try {
-      if (!localStorage.getItem(storageKey)) {
-        setIsOpen(true)
-      }
+      if (localStorage.getItem(storageKey)) return
     } catch (error) {
-      setIsOpen(true)
+      // Allow the prompt when browser storage is unavailable.
     }
+
+    const handleScroll = () => {
+      const scrollableHeight = document.documentElement.scrollHeight - window.innerHeight
+      const threshold = Math.max(0, scrollableHeight * 0.4)
+      if (window.scrollY > 0 && window.scrollY >= threshold) {
+        setIsOpen(true)
+        window.removeEventListener('scroll', handleScroll)
+      }
+    }
+
+    window.addEventListener('scroll', handleScroll, { passive: true })
+    return () => window.removeEventListener('scroll', handleScroll)
   }, [isHomeRoute, storageKey])
+
+  useEffect(() => {
+    setIsFooterVisible(false)
+    if (!isHomeRoute || typeof IntersectionObserver === 'undefined') return
+
+    const footer = document.querySelector('footer')
+    if (!footer) return
+
+    const observer = new IntersectionObserver(([entry]) => {
+      setIsFooterVisible(entry.isIntersecting)
+    })
+    observer.observe(footer)
+
+    return () => observer.disconnect()
+  }, [isHomeRoute])
 
   const closePrompt = () => {
     setIsOpen(false)
@@ -37,7 +61,7 @@ export default function FollowPrompt() {
     }
   }
 
-  if (!isOpen || !isHomeRoute) return null
+  if (!isOpen || !isHomeRoute || isFooterVisible) return null
 
   const socialLinks = [
     { label: 'YouTube', href: currentBranch?.socials?.youtube, icon: Youtube },
@@ -46,57 +70,45 @@ export default function FollowPrompt() {
   ].filter((social) => social.href)
 
   return (
-    <div
-      className="fixed inset-0 z-[70] flex items-center justify-center bg-black/25 p-4 backdrop-blur-[2px]"
-      role="presentation"
-      onMouseDown={(event) => {
-        if (event.target === event.currentTarget) closePrompt()
-      }}
-      onTouchStart={(event) => {
-        if (event.target === event.currentTarget) closePrompt()
-      }}
+    <aside
+      className="follow-prompt-enter fixed bottom-3 right-3 z-40 w-fit max-w-[64vw] rounded-2xl border border-white/50 bg-[#FCFBF7]/95 p-3 text-left text-[#26332F] shadow-xl backdrop-blur-md sm:bottom-4 sm:right-4 sm:max-w-[40vw] sm:p-4 lg:max-w-[24vw]"
+      role="region"
+      aria-label="Follow Dr. Jha"
     >
-      <div
-        role="dialog"
-        aria-modal="true"
-        aria-labelledby="follow-prompt-title"
-        className="relative w-full max-w-md rounded-3xl border border-white/30 bg-[#FCFBF7]/95 p-7 text-center shadow-2xl backdrop-blur-md sm:p-9"
+      <button
+        type="button"
+        onClick={closePrompt}
+        aria-label="Close follow prompt"
+        className="absolute right-2 top-2 inline-flex h-7 w-7 items-center justify-center rounded-full text-stone-500 transition-colors hover:bg-stone-200/70 hover:text-stone-900 sm:right-3 sm:top-3 sm:h-8 sm:w-8"
       >
-        <button
-          type="button"
-          onClick={closePrompt}
-          aria-label="Close follow prompt"
-          className="absolute right-4 top-4 inline-flex h-9 w-9 items-center justify-center rounded-full text-stone-500 transition-colors hover:bg-stone-200/70 hover:text-stone-900"
-        >
-          <X className="h-5 w-5" />
-        </button>
+        <X className="h-4 w-4 sm:h-5 sm:w-5" />
+      </button>
 
-        <p className="mb-2 text-[10px] font-bold uppercase tracking-[0.2em] text-[#064C3B]">
-          Stay Connected
-        </p>
-        <h2 id="follow-prompt-title" className="font-serif text-2xl font-bold leading-tight text-[#26332F] sm:text-3xl">
-          Help us grow by leaving us a follow
-        </h2>
-        <p className="mt-3 text-sm leading-relaxed text-stone-600">
-          Follow Dr. Jha for clinical guidance, recovery updates, and helpful wellness content.
-        </p>
+      <p className="mb-1 pr-7 text-[9px] font-bold uppercase tracking-[0.16em] text-[#064C3B] sm:mb-2 sm:text-[10px] sm:tracking-[0.2em]">
+        Stay Connected
+      </p>
+      <h2 className="pr-5 font-serif text-sm font-bold leading-tight text-[#26332F] sm:text-base">
+        Help us grow by leaving us a follow
+      </h2>
+      <p className="mt-2 hidden text-sm leading-relaxed text-stone-600 sm:block">
+        Follow Dr. Jha for clinical guidance, recovery updates, and helpful wellness content.
+      </p>
 
-        <div className="mt-6 flex items-center justify-center gap-3">
-          {socialLinks.map(({ label, href, icon: Icon }) => (
-            <a
-              key={label}
-              href={href}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label={`Follow us on ${label}`}
-              onClick={closePrompt}
-              className="inline-flex h-12 w-12 items-center justify-center rounded-full bg-[#064C3B] text-white shadow-md transition-transform hover:-translate-y-0.5 hover:bg-[#073D32]"
-            >
-              <Icon className="h-5 w-5" />
-            </a>
-          ))}
-        </div>
+      <div className="mt-3 flex items-center justify-center gap-2 sm:mt-4 sm:gap-3">
+        {socialLinks.map(({ label, href, icon: Icon }) => (
+          <a
+            key={label}
+            href={href}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`Follow us on ${label}`}
+            onClick={closePrompt}
+            className="inline-flex h-8 w-8 items-center justify-center rounded-full bg-[#064C3B] text-white shadow-md transition-transform hover:-translate-y-0.5 hover:bg-[#073D32] sm:h-10 sm:w-10"
+          >
+            <Icon className="h-4 w-4 sm:h-5 sm:w-5" />
+          </a>
+        ))}
       </div>
-    </div>
+    </aside>
   )
 }

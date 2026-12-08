@@ -8,6 +8,7 @@ import Button from '../components/common/Button'
 import BranchCard from '../components/branches/BranchCard'
 import LocationSchematic from '../components/branches/LocationSchematic'
 import { branches } from '../data/branches'
+import { getImageDimensions } from '../utils/imageDimensions'
 import { reviewsData } from '../data/reviews'
 import { CLINIC_ORGANIZATION, createBreadcrumbSchema } from '../utils/seoStructuredData'
 import {
@@ -174,6 +175,8 @@ export default function Branches() {
                   alt="Dr. Jha Physiotherapy clinical treatment and consultation facility"
                   className="w-full h-full object-cover object-center"
                   loading="eager"
+                  width={900}
+                  height={600}
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
                 <div className="absolute bottom-5 left-5 right-5 text-white">
@@ -288,6 +291,9 @@ export default function Branches() {
                       alt="Dr. Jha Physiotherapy clinic facility in Mira Road"
                       className="w-full h-full object-cover object-center"
                       loading="lazy"
+                      decoding="async"
+                      width={getImageDimensions(miraRoadBranch.image).width}
+                      height={getImageDimensions(miraRoadBranch.image).height}
                     />
                   </div>
                 </div>
@@ -472,6 +478,9 @@ export default function Branches() {
                     alt="Private consultation and evaluation room"
                     className="w-full h-full object-cover"
                     loading="lazy"
+                    decoding="async"
+                    width={800}
+                    height={533}
                   />
                 </div>
                 <div className="p-5 sm:p-6">
@@ -491,6 +500,9 @@ export default function Branches() {
                     alt="Manual therapy and acupuncture care tables"
                     className="w-full h-full object-cover"
                     loading="lazy"
+                    decoding="async"
+                    width={800}
+                    height={533}
                   />
                 </div>
                 <div className="p-5 sm:p-6">
@@ -510,6 +522,9 @@ export default function Branches() {
                     alt="Active movement rehabilitation zone"
                     className="w-full h-full object-cover"
                     loading="lazy"
+                    decoding="async"
+                    width={800}
+                    height={533}
                   />
                 </div>
                 <div className="p-5 sm:p-6">

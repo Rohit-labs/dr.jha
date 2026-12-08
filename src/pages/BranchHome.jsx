@@ -1,5 +1,5 @@
 import React, { useEffect } from 'react'
-import { useParams } from 'react-router-dom'
+import { useLocation, useParams } from 'react-router-dom'
 import PageContainer from '../components/layout/PageContainer'
 import SEO from '../components/common/SEO'
 import Hero from '../components/home/Hero'
@@ -10,13 +10,13 @@ import BranchClinicSection from '../components/branches/BranchClinicSection'
 import PatientReviews from '../components/home/PatientReviews'
 import FollowPrompt from '../components/home/FollowPrompt'
 import RecoveryStories from '../components/home/RecoveryStories'
-import LocalDirectoryLinks from '../components/branches/LocalDirectoryLinks'
 import NotFound from './NotFound'
 import { getBranchBySlug } from '../data/branches'
 import { useBranchContext } from '../context/BranchContext'
 import { createBranchClinicSchema } from '../utils/seoStructuredData'
 
 export default function BranchHome({ branchSlug: propSlug }) {
+  const { pathname } = useLocation()
   const { slug: paramSlug } = useParams()
   const slug = propSlug || paramSlug
   const branch = getBranchBySlug(slug)
@@ -40,7 +40,9 @@ export default function BranchHome({ branchSlug: propSlug }) {
       <SEO
         title={branch.seo?.pageTitle || `Physiotherapy & Acupuncture in ${branch.name} | Dr. Jha Centre`}
         description={branch.seo?.metaDescription || branch.description}
-        canonicalUrl={branch.seo?.canonicalUrl || `https://drjhaphysio.in/${branch.slug}`}
+        canonicalUrl={pathname === '/'
+          ? 'https://drjhaphysio.in/'
+          : branch.seo?.canonicalUrl || `https://drjhaphysio.in/${branch.slug}`}
         ogImage={branch.image}
         structuredData={structuredData}
       />
@@ -63,7 +65,6 @@ export default function BranchHome({ branchSlug: propSlug }) {
       {/* 6. Patient Reviews */}
       <PatientReviews branch={branch} />
       <RecoveryStories />
-      <LocalDirectoryLinks branch={branch} />
 
       <FollowPrompt />
     </PageContainer>

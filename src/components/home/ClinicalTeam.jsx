@@ -11,6 +11,7 @@ import {
   Clock
 } from 'lucide-react'
 import { doctors } from '../../data/team'
+import { getImageDimensions } from '../../utils/imageDimensions'
 
 export default function ClinicalTeam({ branch }) {
   // Determine which doctors belong to the current branch
@@ -45,7 +46,7 @@ export default function ClinicalTeam({ branch }) {
   }, [branch])
 
   return (
-    <section className="w-full bg-[#F8F6F0] pt-4 sm:pt-6 lg:pt-8 pb-16 sm:pb-20 lg:pb-24 font-sans antialiased text-[#26332F] relative overflow-hidden">
+    <section className="w-full bg-[#F8F6F0] pt-4 sm:pt-6 lg:pt-8 pb-12 sm:pb-14 lg:pb-16 font-sans antialiased text-[#26332F] relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* ═══════════ SECTION HEADING ═══════════ */}
@@ -99,6 +100,9 @@ export default function ClinicalTeam({ branch }) {
                         className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500"
                         style={{ objectPosition: doc.imagePosition || 'center 25%' }}
                         loading="lazy"
+                        decoding="async"
+                        width={getImageDimensions(doc.image).width}
+                        height={getImageDimensions(doc.image).height}
                       />
 
                       {/* Role Tag Badge */}
@@ -242,6 +246,9 @@ export default function ClinicalTeam({ branch }) {
                   className="w-full h-full object-cover"
                   style={{ objectPosition: branchDoctors[0].imagePosition || 'center 25%' }}
                   loading="lazy"
+                  decoding="async"
+                  width={getImageDimensions(branchDoctors[0].image).width}
+                  height={getImageDimensions(branchDoctors[0].image).height}
                 />
 
                 {/* Doctor Role Badge */}

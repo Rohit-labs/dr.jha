@@ -14,6 +14,9 @@ export default function CaseStudyCard({ caseStudy }) {
             alt={title}
             className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500"
             loading="lazy"
+            decoding="async"
+            width={900}
+            height={600}
           />
         </div>
 

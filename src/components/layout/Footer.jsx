@@ -2,6 +2,7 @@ import React from 'react'
 import { Link } from 'react-router-dom'
 import { MapPin, Phone, Clock, ArrowRight, Calendar, Youtube, Facebook, Instagram } from 'lucide-react'
 import { useBranchContext } from '../../context/BranchContext'
+import { getImageDimensions } from '../../utils/imageDimensions'
 
 export default function Footer() {
   const { currentBranch } = useBranchContext()
@@ -26,6 +27,10 @@ export default function Footer() {
                   src="/images/logo/logo.png"
                   alt="Dr. Jha Physiotherapy & Acupuncture Logo"
                   className="w-full h-full object-contain"
+                  loading="lazy"
+                  decoding="async"
+                  width={getImageDimensions('/images/logo/logo.png').width}
+                  height={getImageDimensions('/images/logo/logo.png').height}
                 />
               </div>
               <div className="flex flex-col">

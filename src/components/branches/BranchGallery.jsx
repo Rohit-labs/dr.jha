@@ -1,4 +1,5 @@
 import React from 'react'
+import { getImageDimensions } from '../../utils/imageDimensions'
 
 export default function BranchGallery({ gallery = [], branchName = '' }) {
   if (!gallery || gallery.length === 0) return null
@@ -27,6 +28,9 @@ export default function BranchGallery({ gallery = [], branchName = '' }) {
               alt={gallery[0].caption || `${branchName} clinic room`}
               className="w-full h-full object-cover"
               loading="lazy"
+              decoding="async"
+              width={getImageDimensions(gallery[0].url).width}
+              height={getImageDimensions(gallery[0].url).height}
             />
             {gallery[0].caption && (
               <div className="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent p-4 text-white">
@@ -50,6 +54,9 @@ export default function BranchGallery({ gallery = [], branchName = '' }) {
                 alt={item.caption || `${branchName} treatment facility`}
                 className="w-full h-full object-cover"
                 loading="lazy"
+                decoding="async"
+                width={getImageDimensions(item.url).width}
+                height={getImageDimensions(item.url).height}
               />
               {item.caption && (
                 <div className="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent p-3 text-white">

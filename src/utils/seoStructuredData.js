@@ -6,6 +6,10 @@
 
 export const BASE_URL = 'https://drjhaphysio.in'
 
+export function toAbsoluteSiteUrl(url) {
+  return new URL(url, `${BASE_URL}/`).href
+}
+
 /**
  * Common Social Profiles for Knowledge Graph (sameAs)
  */
@@ -28,8 +32,8 @@ export const CLINIC_ORGANIZATION = {
   'logo': {
     '@type': 'ImageObject',
     'url': `${BASE_URL}/images/logo/logo.png`,
-    'width': '512',
-    'height': '512'
+    'width': '192',
+    'height': '192'
   },
   'image': `${BASE_URL}/images/logo/logo.png`,
   'description': 'Comprehensive evidence-based physiotherapy, neurological rehabilitation, and medical acupuncture clinics across Mira Road, Vasai, and Surat.',
@@ -43,7 +47,7 @@ export const CLINIC_ORGANIZATION = {
     '@id': `${BASE_URL}/#founder`,
     'name': 'Dr. Pranab Jha',
     'jobTitle': 'Senior Physiotherapist & Medical Acupuncturist',
-    'image': `${BASE_URL}/images/doctors/dr-pranab-jha.jpg`,
+    'image': `${BASE_URL}/images/doctors/dr-pranab-jha.webp`,
     'medicalSpecialty': [
       'Physiotherapy',
       'Acupuncture',
@@ -69,7 +73,7 @@ export const CLINIC_ORGANIZATION = {
       'name': 'Dr Jha Physiotherapy Flagship Centre - Mira Road',
       'url': `${BASE_URL}/mira-road`,
       'telephone': '+91-9146036559',
-      'image': `${BASE_URL}/images/clinics/mira-road/mira-road-clinic-2.png`,
+      'image': `${BASE_URL}/images/clinics/mira-road/mira-road-clinic-2.webp`,
       'priceRange': '₹₹',
       'address': {
         '@type': 'PostalAddress',

@@ -1,6 +1,7 @@
 import React from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { ArrowRight } from 'lucide-react'
+import { getImageDimensions } from '../../utils/imageDimensions'
 
 /* ──────────────── Foliage SVG accents ──────────────── */
 function FoliageTopLeft() {
@@ -60,7 +61,7 @@ export default function ExploreCare({ branch }) {
       slug: 'laser-therapy',
       title: 'Laser Therapy (Photobiomodulation)',
       description: 'Advanced clinical laser therapy for deep cellular tissue repair, rapid inflammation relief and nerve healing.',
-      image: '/images/treatments/laser-therapy-2.jpeg',
+      image: '/images/treatments/laser-therapy-2.webp',
       imageAlt: 'Laser therapy session at Dr. Jha clinic',
       category: 'ADVANCED MODALITY',
     },
@@ -80,7 +81,7 @@ export default function ExploreCare({ branch }) {
         slug: 'laser-therapy',
         title: 'Clinical LASER Therapy',
         description: 'Advanced laser photobiomodulation for cellular repair, deep tendon recovery and rapid pain relief in Surat.',
-        image: '/images/treatments/laser-therapy-surat.jpeg',
+        image: '/images/treatments/laser-therapy-surat.webp',
         imageAlt: 'Laser therapy photobiomodulation session at Surat clinic',
         category: 'ADVANCED ELECTRO-MODALITY',
         featured: true,
@@ -113,7 +114,7 @@ export default function ExploreCare({ branch }) {
         slug: 'acupuncture',
         title: 'Medical Acupuncture',
         description: 'Sterile fine-needle therapy stimulating neuro-meridian points for chronic joint and nerve relief.',
-        image: '/images/treatments/acupuncture-2.jpeg',
+        image: '/images/treatments/acupuncture-2.webp',
         imageAlt: 'Medical acupuncture at Surat clinic',
         category: 'ACUPUNCTURE CARE',
       },
@@ -132,7 +133,7 @@ export default function ExploreCare({ branch }) {
         slug: 'physiotherapy',
         title: 'Physiotherapy & Rehab',
         description: 'Manual joint mobilization, posture retraining, and post-surgical recovery at Vasai West.',
-        image: '/images/treatments/physio-vasai.jpeg',
+        image: '/images/treatments/physio-vasai.webp',
         imageAlt: 'Physiotherapy rehabilitation at Vasai clinic',
         category: 'CORE REHABILITATION',
       },
@@ -229,6 +230,9 @@ export default function ExploreCare({ branch }) {
                       alt={card.imageAlt}
                       className="w-full h-full object-cover group-hover:scale-[1.04] transition-transform duration-500"
                       loading="lazy"
+                      decoding="async"
+                      width={getImageDimensions(card.image).width}
+                      height={getImageDimensions(card.image).height}
                     />
                   </div>
                 </Link>
@@ -248,6 +252,9 @@ export default function ExploreCare({ branch }) {
                     alt={center.imageAlt}
                     className="w-full h-full object-cover [clip-path:ellipse(85%_95%_at_50%_15%)] group-hover:scale-[1.03] transition-transform duration-500"
                     loading="lazy"
+                    decoding="async"
+                    width={getImageDimensions(center.image).width}
+                    height={getImageDimensions(center.image).height}
                   />
                 </div>
 
@@ -302,6 +309,9 @@ export default function ExploreCare({ branch }) {
                       alt={card.imageAlt}
                       className="w-full h-full object-cover group-hover:scale-[1.04] transition-transform duration-500"
                       loading="lazy"
+                      decoding="async"
+                      width={getImageDimensions(card.image).width}
+                      height={getImageDimensions(card.image).height}
                     />
                   </div>
                 </Link>

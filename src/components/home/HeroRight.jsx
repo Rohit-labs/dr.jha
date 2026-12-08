@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react'
 import { useLocation } from 'react-router-dom'
+import { getImageDimensions } from '../../utils/imageDimensions'
 
 export default function HeroRight({ branch }) {
   const location = useLocation()
@@ -19,9 +20,9 @@ export default function HeroRight({ branch }) {
     pathname === '/'
 
   // Branch-specific treatment photos (Mira Road / default reverted to original)
-  let defaultMain = '/images/treatments/exercise-therapy.jpeg'
+  let defaultMain = '/images/treatments/exercise-therapy.webp'
   let defaultTop = '/images/treatments/exercise-therapy-3.jpeg'
-  let defaultBottom = '/images/treatments/laser-therapy-2.jpeg'
+  let defaultBottom = '/images/treatments/laser-therapy-2.webp'
 
   let mainAlt = 'Physiotherapist providing hands-on exercise rehabilitation therapy'
   let topAlt = 'Manual therapy and specialized musculoskeletal joint mobilization'
@@ -29,15 +30,15 @@ export default function HeroRight({ branch }) {
 
   if (isSurat) {
     defaultMain = '/images/treatments/exercise-therapy-2-surat.jpeg'
-    defaultTop = '/images/treatments/laser-therapy-surat.jpeg'
+    defaultTop = '/images/treatments/laser-therapy-surat.webp'
     defaultBottom = '/images/treatments/shockwave-therapy-2-surat.jpeg'
     mainAlt = 'Physiotherapist providing exercise therapy in Surat clinic'
     topAlt = 'Advanced clinical LASER photobiomodulation in Surat clinic'
     bottomAlt = 'Advanced clinical shockwave therapy treatment in Surat clinic'
   } else if (isVasai) {
-    defaultMain = '/images/treatments/physio-vasai.jpeg'
-    defaultTop = '/images/treatments/manual-therapy-vasai.jpeg'
-    defaultBottom = '/images/treatments/shweta-jha-vasai.jpeg'
+    defaultMain = '/images/treatments/physio-vasai.webp'
+    defaultTop = '/images/treatments/manual-therapy-vasai.webp'
+    defaultBottom = '/images/treatments/shweta-jha-vasai.webp'
     mainAlt = 'Physiotherapy and lower limb rehabilitation session at Vasai clinic'
     topAlt = 'Shoulder mobilization and manual therapy session at Vasai clinic'
     bottomAlt = 'Expert physical rehabilitation and acupuncture care with Dr. Shweta Jha at Vasai'
@@ -143,6 +144,9 @@ export default function HeroRight({ branch }) {
             src={mainImgSrc}
             alt={mainAlt}
             loading="eager"
+            fetchPriority="high"
+            width={getImageDimensions(mainImgSrc).width}
+            height={getImageDimensions(mainImgSrc).height}
             className="w-full h-full object-cover rounded-[55px_55px_150px_70px] sm:rounded-[75px_75px_190px_90px] border-4 sm:border-[6px] border-[#F8F6F0]/90"
           />
         </div>
@@ -160,6 +164,9 @@ export default function HeroRight({ branch }) {
             src={topImgSrc}
             alt={topAlt}
             loading="lazy"
+            decoding="async"
+            width={getImageDimensions(topImgSrc).width}
+            height={getImageDimensions(topImgSrc).height}
             className="w-full h-full object-cover rounded-[32px] sm:rounded-[42px] border-[6px] sm:border-[8px] border-[#F8F6F0]"
           />
         </div>
@@ -177,6 +184,9 @@ export default function HeroRight({ branch }) {
             src={bottomImgSrc}
             alt={bottomAlt}
             loading="lazy"
+            decoding="async"
+            width={getImageDimensions(bottomImgSrc).width}
+            height={getImageDimensions(bottomImgSrc).height}
             className="w-full h-full object-cover rounded-[32px] sm:rounded-[42px] border-[6px] sm:border-[8px] border-[#F8F6F0]"
           />
         </div>

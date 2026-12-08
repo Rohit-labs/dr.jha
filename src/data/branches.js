@@ -53,7 +53,7 @@ export const branches = [
       latitude: 19.2812,
       longitude: 72.8561
     },
-    image: '/images/clinics/mira-road/mira-road-clinic-2.png',
+    image: '/images/clinics/mira-road/mira-road-clinic-2.webp',
     gallery: [
       {
         url: '/images/treatments/physio-mira-road.jpeg',
@@ -64,14 +64,14 @@ export const branches = [
         caption: 'Hands-on movement & spine rehabilitation at Mira Road'
       },
       {
-        url: '/images/treatments/laser-therapy-2.jpeg',
+        url: '/images/treatments/laser-therapy-2.webp',
         caption: 'Clinical laser photobiomodulation & deep healing'
       }
     ],
     treatmentPhotos: [
       '/images/treatments/physio-mira-road.jpeg',
       '/images/treatments/physio-2-mira-road.jpeg',
-      '/images/treatments/laser-therapy-2.jpeg'
+      '/images/treatments/laser-therapy-2.webp'
     ],
     services: [
       'Orthopaedic Physiotherapy',
@@ -88,7 +88,7 @@ export const branches = [
       { name: 'Dry Needling & Myofascial Release', slug: 'dry-needling', image: '/images/treatments/acupuncture-4.jpeg', category: 'Pain Management' },
       { name: 'Neurological Rehabilitation', slug: 'scalp-acupuncture', image: '/images/treatments/scalp-acupuncture.jpeg', category: 'Neuro Recovery' },
       { name: 'Post-Surgical Recovery Protocols', slug: 'exercise-therapy', image: '/images/treatments/physio-2-mira-road.jpeg', category: 'Post-Operative' },
-      { name: 'Sports Injury Rehabilitation', slug: 'exercise-therapy', image: '/images/treatments/exercise-therapy.jpeg', category: 'Athletic Recovery' }
+      { name: 'Sports Injury Rehabilitation', slug: 'exercise-therapy', image: '/images/treatments/exercise-therapy.webp', category: 'Athletic Recovery' }
     ],
     conditions: [
       { name: 'Back Pain & Spine Care', slug: 'back-pain' },
@@ -182,11 +182,11 @@ export const branches = [
     image: '/images/clinics/vasai/vasai-clinic-2.jpeg',
     gallery: [
       {
-        url: '/images/treatments/physio-vasai.jpeg',
+        url: '/images/treatments/physio-vasai.webp',
         caption: 'Physiotherapy & lower limb rehabilitation with Dr. Shweta Jha at Vasai'
       },
       {
-        url: '/images/treatments/manual-therapy-vasai.jpeg',
+        url: '/images/treatments/manual-therapy-vasai.webp',
         caption: 'Shoulder mobilization & manual therapy session at Vasai'
       },
       {
@@ -199,9 +199,9 @@ export const branches = [
       }
     ],
     treatmentPhotos: [
-      '/images/treatments/physio-vasai.jpeg',
-      '/images/treatments/manual-therapy-vasai.jpeg',
-      '/images/treatments/shweta-jha-vasai.jpeg'
+      '/images/treatments/physio-vasai.webp',
+      '/images/treatments/manual-therapy-vasai.webp',
+      '/images/treatments/shweta-jha-vasai.webp'
     ],
 
     services: [
@@ -213,12 +213,12 @@ export const branches = [
       'Knee & Shoulder Rehabilitation'
     ],
     treatments: [
-      { name: 'Spinal & Back Pain Therapy', slug: 'physiotherapy', image: '/images/treatments/physio-vasai.jpeg', category: 'Spine Health' },
-      { name: 'Joint Mobilization & Manual Care', slug: 'manual-therapy', image: '/images/treatments/manual-therapy-vasai.jpeg', category: 'Manual Therapy' },
-      { name: 'Post-Operative Orthopaedic Rehab', slug: 'exercise-therapy', image: '/images/treatments/shweta-jha-vasai.jpeg', category: 'Post-Surgical' },
+      { name: 'Spinal & Back Pain Therapy', slug: 'physiotherapy', image: '/images/treatments/physio-vasai.webp', category: 'Spine Health' },
+      { name: 'Joint Mobilization & Manual Care', slug: 'manual-therapy', image: '/images/treatments/manual-therapy-vasai.webp', category: 'Manual Therapy' },
+      { name: 'Post-Operative Orthopaedic Rehab', slug: 'exercise-therapy', image: '/images/treatments/shweta-jha-vasai.webp', category: 'Post-Surgical' },
       { name: 'Medical Acupuncture Sessions', slug: 'acupuncture', image: '/images/treatments/acupuncture.jpeg', category: 'Acupuncture' },
-      { name: 'Geriatric Mobility & Balance Care', slug: 'exercise-therapy', image: '/images/treatments/balance-rehab-vasai.jpeg', category: 'Senior Health' },
-      { name: 'Shoulder & Knee Restoration', slug: 'exercise-therapy', image: '/images/treatments/exercise-therapy-vasai.jpeg', category: 'Joint Care' }
+      { name: 'Geriatric Mobility & Balance Care', slug: 'exercise-therapy', image: '/images/treatments/balance-rehab-vasai.webp', category: 'Senior Health' },
+      { name: 'Shoulder & Knee Restoration', slug: 'exercise-therapy', image: '/images/treatments/exercise-therapy-vasai.webp', category: 'Joint Care' }
     ],
     conditions: [
       { name: 'Back Pain & Lumbar Strain', slug: 'back-pain' },
@@ -303,7 +303,7 @@ export const branches = [
     image: '/images/clinics/surat/surat-clinic-2.jpeg',
     gallery: [
       {
-        url: '/images/treatments/laser-therapy-surat.jpeg',
+        url: '/images/treatments/laser-therapy-surat.webp',
         caption: 'Deep tissue laser photobiomodulation in Surat'
       },
       {
@@ -320,7 +320,7 @@ export const branches = [
       }
     ],
     treatmentPhotos: [
-      '/images/treatments/laser-therapy-surat.jpeg',
+      '/images/treatments/laser-therapy-surat.webp',
       '/images/treatments/exercise-therapy-2-surat.jpeg',
       '/images/treatments/cosmetic-acupuncture-laser-surat.jpeg',
       '/images/treatments/shockwave-therapy-2-surat.jpeg'
@@ -336,8 +336,8 @@ export const branches = [
     treatments: [
       { name: 'Advanced Musculoskeletal Rehab', slug: 'physiotherapy', image: '/images/treatments/exercise-therapy-2-surat.jpeg', category: 'Orthopaedics' },
       { name: 'Sports Performance Recovery', slug: 'shockwave-therapy', image: '/images/treatments/shockwave-therapy-2-surat.jpeg', category: 'Sports Rehab' },
-      { name: 'Medical Acupuncture & Needling', slug: 'acupuncture', image: '/images/treatments/acupuncture-2.jpeg', category: 'Acupuncture' },
-      { name: 'Spine Alignment & Postural Laser Therapy', slug: 'laser-therapy', image: '/images/treatments/laser-therapy-surat.jpeg', category: 'Spine Care' },
+      { name: 'Medical Acupuncture & Needling', slug: 'acupuncture', image: '/images/treatments/acupuncture-2.webp', category: 'Acupuncture' },
+      { name: 'Spine Alignment & Postural Laser Therapy', slug: 'laser-therapy', image: '/images/treatments/laser-therapy-surat.webp', category: 'Spine Care' },
       { name: 'Facial Rejuvenation & Cosmetic Laser', slug: 'cosmetic-acupuncture-laser', image: '/images/treatments/cosmetic-acupuncture-laser-surat.jpeg', category: 'Aesthetic Care' }
     ],
     conditions: [

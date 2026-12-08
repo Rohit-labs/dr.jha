@@ -47,7 +47,7 @@ export default function PatientReviews({ branch }) {
     <section
       id="patient-reviews"
       aria-labelledby="reviews-heading"
-      className="w-full bg-[#FAF9F5] text-[#26332F] py-16 sm:py-20 lg:py-24 border-y border-stone-200/70 relative overflow-hidden"
+      className="w-full bg-[#FAF9F5] text-[#26332F] py-10 sm:py-12 lg:py-16 border-y border-stone-200/70 relative overflow-hidden"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
 

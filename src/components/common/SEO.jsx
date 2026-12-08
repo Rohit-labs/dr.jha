@@ -1,14 +1,34 @@
-import { useEffect } from 'react'
+import { createContext, useContext, useEffect } from 'react'
+import { toAbsoluteSiteUrl } from '../../utils/seoStructuredData'
+
+export const SeoContext = createContext(null)
 
 export default function SEO({
   title = 'Dr. Jha Physiotherapy & Acupuncture Centre | Mira Road • Vasai • Surat',
   description = 'Evidence-based physiotherapy, rehabilitation, and medical acupuncture care across Mira Road, Vasai, and Surat. Personalized treatment plans for pain-free living.',
   keywords = 'physiotherapy clinic, medical acupuncture, stroke rehabilitation, sciatica treatment, slip disc, bell palsy, frozen shoulder, knee pain, mira road, vasai, surat, dr pranab jha',
+  robots = 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1',
   canonicalUrl,
   ogType = 'website',
   ogImage = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=1200&auto=format&fit=crop&q=85',
   structuredData
 }) {
+  const seoCollector = useContext(SeoContext)
+  const absoluteOgImage = toAbsoluteSiteUrl(ogImage)
+
+  if (seoCollector) {
+    seoCollector.current = {
+      title,
+      description,
+      keywords,
+      robots,
+      canonicalUrl,
+      ogType,
+      ogImage: absoluteOgImage,
+      structuredData
+    }
+  }
+
   useEffect(() => {
     // 1. Update Document Title
     document.title = title
@@ -30,7 +50,7 @@ export default function SEO({
     if (keywords) {
       setMeta('name', 'keywords', keywords)
     }
-    setMeta('name', 'robots', 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1')
+    setMeta('name', 'robots', robots)
     setMeta('name', 'author', 'Dr. Pranab Jha, PT')
 
     // Local Geo SEO Tags for Mumbai MMR & Gujarat
@@ -41,7 +61,7 @@ export default function SEO({
     setMeta('property', 'og:title', title)
     setMeta('property', 'og:description', description)
     setMeta('property', 'og:type', ogType)
-    setMeta('property', 'og:image', ogImage)
+    setMeta('property', 'og:image', absoluteOgImage)
     setMeta('property', 'og:site_name', 'Dr Jha Physiotherapy & Acupuncture Centre')
     setMeta('property', 'og:locale', 'en_IN')
     if (canonicalUrl) {
@@ -52,7 +72,7 @@ export default function SEO({
     setMeta('name', 'twitter:card', 'summary_large_image')
     setMeta('name', 'twitter:title', title)
     setMeta('name', 'twitter:description', description)
-    setMeta('name', 'twitter:image', ogImage)
+    setMeta('name', 'twitter:image', absoluteOgImage)
 
     // 5. Canonical Tag
     let canonicalLink = document.querySelector('link[rel="canonical"]')
@@ -87,7 +107,7 @@ export default function SEO({
       const el = document.getElementById(SCRIPT_ID)
       if (el) el.remove()
     }
-  }, [title, description, keywords, canonicalUrl, ogType, ogImage, structuredData])
+  }, [title, description, keywords, robots, canonicalUrl, ogType, ogImage, structuredData])
 
   return null
 }

@@ -1,0 +1,71 @@
+const IMAGE_DIMENSIONS = {
+  '/images/clinics/mira-road/mira-road-clinic-1.webp': [1100, 825],
+  '/images/clinics/mira-road/mira-road-clinic-2.webp': [1200, 900],
+  '/images/clinics/mira-road/mira-road-clinic-3.webp': [1200, 900],
+  '/images/clinics/mira-road/mira-road-clinic-4.webp': [1200, 900],
+  '/images/clinics/surat/surat-clinic-1.jpeg': [960, 1280],
+  '/images/clinics/surat/surat-clinic-2.jpeg': [960, 1280],
+  '/images/clinics/surat/surat-clinic-3.jpeg': [960, 1280],
+  '/images/clinics/surat/surat-clinic-4.jpeg': [960, 1280],
+  '/images/clinics/surat/surat-clinic-5.jpeg': [960, 1280],
+  '/images/clinics/surat/surat-clinic-6.jpeg': [960, 1280],
+  '/images/clinics/surat/surat-clinic-7.jpeg': [1280, 960],
+  '/images/clinics/surat/surat-clinic-8.jpeg': [960, 1280],
+  '/images/clinics/vasai/vasai-clinic-1.jpeg': [960, 1280],
+  '/images/clinics/vasai/vasai-clinic-2.jpeg': [1280, 960],
+  '/images/clinics/vasai/vasai-clinic-3.webp': [1200, 900],
+  '/images/clinics/vasai/vasai-clinic-4.jpeg': [1280, 960],
+  '/images/clinics/vasai/vasai-clinic-5.jpeg': [960, 1280],
+  '/images/clinics/vasai/vasai-clinic-6.jpeg': [960, 1280],
+  '/images/doctors/dr-pranab-jha.webp': [600, 688],
+  '/images/doctors/hr-anupam-jha.webp': [600, 804],
+  '/images/doctors/hr-samta-salecha.jpg': [600, 900],
+  '/images/doctors/hr-shweta-jha.webp': [600, 750],
+  '/images/logo/logo-transparent.png': [600, 600],
+  '/images/logo/logo-white-bg.png': [600, 600],
+  '/images/logo/logo.png': [192, 192],
+  '/images/treatments/acupuncture-2.webp': [1200, 900],
+  '/images/treatments/acupuncture-3.webp': [1200, 1600],
+  '/images/treatments/acupuncture-4.jpeg': [640, 1346],
+  '/images/treatments/acupuncture.jpeg': [1200, 1600],
+  '/images/treatments/auriculotherapy-auricular-seed.jpeg': [561, 1376],
+  '/images/treatments/auriculotherapy.webp': [949, 1523],
+  '/images/treatments/balance-rehab-vasai.webp': [960, 1280],
+  '/images/treatments/bloodletting-therapy.webp': [1200, 1600],
+  '/images/treatments/cosmetic-acupuncture-laser-2.jpeg': [800, 1422],
+  '/images/treatments/cosmetic-acupuncture-laser-surat.jpeg': [720, 1280],
+  '/images/treatments/dry-cupping-therapy.jpeg': [1600, 1200],
+  '/images/treatments/exercise-therapy-2-surat.jpeg': [960, 1280],
+  '/images/treatments/exercise-therapy-3.jpeg': [1200, 1600],
+  '/images/treatments/exercise-therapy-vasai.webp': [960, 1280],
+  '/images/treatments/exercise-therapy.webp': [1200, 1600],
+  '/images/treatments/fire-cupping.webp': [943, 1668],
+  '/images/treatments/ginger-moxibustion.jpeg': [899, 1599],
+  '/images/treatments/guasa-therapy-1.jpeg': [902, 1600],
+  '/images/treatments/guasa-therapy-2.jpeg': [902, 1600],
+  '/images/treatments/guasa-therapy-3.jpeg': [902, 1600],
+  '/images/treatments/laser-mira-road.webp': [902, 1600],
+  '/images/treatments/laser-therapy-2.webp': [1200, 1600],
+  '/images/treatments/laser-therapy-surat.webp': [1200, 1600],
+  '/images/treatments/manual-therapy-vasai.webp': [960, 1280],
+  '/images/treatments/moxibustion-therapy.jpeg': [1600, 1512],
+  '/images/treatments/physio-2-mira-road.jpeg': [716, 1600],
+  '/images/treatments/physio-mira-road.jpeg': [716, 1600],
+  '/images/treatments/physio-vasai.webp': [960, 1280],
+  '/images/treatments/scalp-acupuncture.jpeg': [900, 1600],
+  '/images/treatments/shockwave-therapy-2-surat.jpeg': [899, 1599],
+  '/images/treatments/shockwave-therapy.jpeg': [1200, 1600],
+  '/images/treatments/shweta-jha-vasai.webp': [960, 1280],
+  '/images/treatments/wet-cupping-therapy.jpeg': [960, 1280],
+}
+
+export function getImageDimensions(src) {
+  const imagePath = new URL(src, 'https://drjhaphysio.in').pathname
+  const dimensions = IMAGE_DIMENSIONS[imagePath]
+
+  if (!dimensions) {
+    throw new Error(`Missing intrinsic image dimensions for ${src}`)
+  }
+
+  return { width: dimensions[0], height: dimensions[1] }
+}

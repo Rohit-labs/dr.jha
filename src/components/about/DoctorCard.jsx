@@ -1,5 +1,6 @@
 import React from 'react'
 import { MapPin, ShieldCheck, Award, Phone, GraduationCap, Activity } from 'lucide-react'
+import { getImageDimensions } from '../../utils/imageDimensions'
 
 export default function DoctorCard({ doctor }) {
   const {
@@ -27,6 +28,9 @@ export default function DoctorCard({ doctor }) {
             className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500"
             style={{ objectPosition: imagePosition || 'center 20%', ...doctor.imageStyle }}
             loading="lazy"
+            decoding="async"
+            width={getImageDimensions(image).width}
+            height={getImageDimensions(image).height}
           />
           {/* Role Tag Badge — top left */}
           {role && (

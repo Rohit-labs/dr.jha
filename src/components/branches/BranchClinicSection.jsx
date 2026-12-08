@@ -1,5 +1,6 @@
 import React, { useState } from 'react'
 import { MapPin, Clock, Phone, ExternalLink, Navigation, MessageCircle } from 'lucide-react'
+import { getImageDimensions } from '../../utils/imageDimensions'
 
 export default function BranchClinicSection({ branch }) {
   if (!branch) return null
@@ -22,18 +23,18 @@ export default function BranchClinicSection({ branch }) {
 
   const miraRoadImages = [
     {
-      url: '/images/clinics/mira-road/mira-road-clinic-2.png',
-      fallback: '/images/clinics/mira-road/mira-road-clinic-2.png',
+      url: '/images/clinics/mira-road/mira-road-clinic-2.webp',
+      fallback: '/images/clinics/mira-road/mira-road-clinic-2.webp',
       caption: 'Treatment bays and rehabilitation suites at Mira Road',
     },
     {
-      url: '/images/clinics/mira-road/mira-road-clinic-3.png',
-      fallback: '/images/clinics/mira-road/mira-road-clinic-3.png',
+      url: '/images/clinics/mira-road/mira-road-clinic-3.webp',
+      fallback: '/images/clinics/mira-road/mira-road-clinic-3.webp',
       caption: 'Dedicated clinical consultation and therapy areas',
     },
     {
-      url: '/images/clinics/mira-road/mira-road-clinic-4.png',
-      fallback: '/images/clinics/mira-road/mira-road-clinic-4.png',
+      url: '/images/clinics/mira-road/mira-road-clinic-4.webp',
+      fallback: '/images/clinics/mira-road/mira-road-clinic-4.webp',
       caption: 'Modern physiotherapy and sterile acupuncture facility',
     },
   ]
@@ -88,7 +89,7 @@ export default function BranchClinicSection({ branch }) {
 
 
   return (
-    <section className="w-full bg-[#F8F6F0] py-16 sm:py-20 lg:py-24 font-sans antialiased text-[#26332F] relative overflow-hidden border-y border-stone-200/70">
+    <section className="w-full bg-[#F8F6F0] py-10 sm:py-12 lg:py-16 font-sans antialiased text-[#26332F] relative overflow-hidden border-y border-stone-200/70">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* ═══════════ SECTION HEADING ═══════════ */}
@@ -266,6 +267,9 @@ export default function BranchClinicSection({ branch }) {
                       alt={miraRoadImages[miraActiveIndex].caption}
                       className="w-full h-full object-cover object-center transition-all duration-300 group-hover:scale-[1.02]"
                       loading="lazy"
+                      decoding="async"
+                      width={getImageDimensions(miraRoadImages[miraActiveIndex].url).width}
+                      height={getImageDimensions(miraRoadImages[miraActiveIndex].url).height}
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-black/25 pointer-events-none"></div>
 
@@ -317,6 +321,9 @@ export default function BranchClinicSection({ branch }) {
                             alt={item.caption}
                             className="w-full h-full object-cover"
                             loading="lazy"
+                            decoding="async"
+                            width={getImageDimensions(item.url).width}
+                            height={getImageDimensions(item.url).height}
                           />
                         </button>
                       )
@@ -342,6 +349,9 @@ export default function BranchClinicSection({ branch }) {
                       alt={suratImages[suratActiveIndex].caption}
                       className="w-full h-full object-cover object-center transition-all duration-300 group-hover:scale-[1.02]"
                       loading="lazy"
+                      decoding="async"
+                      width={getImageDimensions(suratImages[suratActiveIndex].url).width}
+                      height={getImageDimensions(suratImages[suratActiveIndex].url).height}
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-black/25 pointer-events-none"></div>
 
@@ -393,6 +403,9 @@ export default function BranchClinicSection({ branch }) {
                             alt={item.caption}
                             className="w-full h-full object-cover"
                             loading="lazy"
+                            decoding="async"
+                            width={getImageDimensions(item.url).width}
+                            height={getImageDimensions(item.url).height}
                           />
                         </button>
                       )
@@ -418,6 +431,9 @@ export default function BranchClinicSection({ branch }) {
                       alt={vasaiImages[vasaiActiveIndex].caption}
                       className="w-full h-full object-cover object-center transition-all duration-300 group-hover:scale-[1.02]"
                       loading="lazy"
+                      decoding="async"
+                      width={getImageDimensions(vasaiImages[vasaiActiveIndex].url).width}
+                      height={getImageDimensions(vasaiImages[vasaiActiveIndex].url).height}
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-black/25 pointer-events-none"></div>
 
@@ -469,6 +485,9 @@ export default function BranchClinicSection({ branch }) {
                             alt={item.caption}
                             className="w-full h-full object-cover"
                             loading="lazy"
+                            decoding="async"
+                            width={getImageDimensions(item.url).width}
+                            height={getImageDimensions(item.url).height}
                           />
                         </button>
                       )
@@ -483,6 +502,9 @@ export default function BranchClinicSection({ branch }) {
                       alt={`Dr. Jha clinic facility in ${branch.name}`}
                       className="w-full h-full object-cover object-center"
                       loading="lazy"
+                      decoding="async"
+                      width={getImageDimensions(branch.image).width}
+                      height={getImageDimensions(branch.image).height}
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
                     <div className="absolute bottom-4 left-4 right-4 text-white">
@@ -505,6 +527,9 @@ export default function BranchClinicSection({ branch }) {
                             alt={item.caption || `${branch.name} clinic view ${idx + 1}`}
                             className="w-full h-full object-cover"
                             loading="lazy"
+                            decoding="async"
+                            width={getImageDimensions(item.url).width}
+                            height={getImageDimensions(item.url).height}
                           />
                         </div>
                       ))}

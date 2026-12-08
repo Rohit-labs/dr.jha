@@ -5,4 +5,3 @@
 /Dr%20Jha%20photos/Clinic%20Photos/Vasai/* /images/clinics/vasai/:splat 301
 /Dr%20Jha%20photos/treatment%20photos/* /images/treatments/:splat 301
 /Dr%20Jha%20photos/treatment%20videos/* /videos/treatments/:splat 301
-/*    /index.html   200

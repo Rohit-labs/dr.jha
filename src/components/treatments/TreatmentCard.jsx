@@ -2,6 +2,7 @@ import React from 'react'
 import { Link } from 'react-router-dom'
 import { ArrowRight, CheckCircle2, Sparkles } from 'lucide-react'
 import { useBranchContext } from '../../context/BranchContext'
+import { getImageDimensions } from '../../utils/imageDimensions'
 
 export default function TreatmentCard({ treatment }) {
   const { currentBranch } = useBranchContext()
@@ -27,6 +28,9 @@ export default function TreatmentCard({ treatment }) {
               alt={name}
               className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
               loading="lazy"
+              decoding="async"
+              width={getImageDimensions(displayImage).width}
+              height={getImageDimensions(displayImage).height}
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-60 group-hover:opacity-40 transition-opacity" />
             

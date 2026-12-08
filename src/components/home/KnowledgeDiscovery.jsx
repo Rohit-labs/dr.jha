@@ -374,6 +374,9 @@ export default function ConditionDiscovery() {
                     alt="Physical examination and posture evaluation for back pain relief"
                     className="w-full h-full object-cover object-center group-hover:scale-[1.02] transition-transform duration-500"
                     loading="lazy"
+                    decoding="async"
+                    width={900}
+                    height={600}
                   />
                   <div className="absolute top-4 left-4">
                     <span className="inline-flex items-center px-3 py-1 rounded-full text-[10px] font-bold tracking-[0.16em] uppercase bg-white/95 text-[#064C3B] border border-stone-200/70 shadow-xs backdrop-blur-xs">

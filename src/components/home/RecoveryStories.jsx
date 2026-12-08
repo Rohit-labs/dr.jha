@@ -12,7 +12,7 @@ import {
 function SubtleFoliageLeft() {
   return (
     <svg
-      className="absolute top-12 -left-10 w-44 h-64 text-white/[0.03] pointer-events-none z-0"
+      className="absolute top-12 -left-10 w-44 h-64 text-[#064C3B]/[0.04] pointer-events-none z-0"
       viewBox="0 0 140 200"
       fill="currentColor"
     >
@@ -25,7 +25,7 @@ function SubtleFoliageLeft() {
 function SubtleFoliageRight() {
   return (
     <svg
-      className="absolute bottom-16 -right-10 w-48 h-72 text-white/[0.03] pointer-events-none z-0 rotate-180"
+      className="absolute bottom-16 -right-10 w-48 h-72 text-[#064C3B]/[0.04] pointer-events-none z-0 rotate-180"
       viewBox="0 0 140 200"
       fill="currentColor"
     >
@@ -128,7 +128,7 @@ const supportingCases = [
 
 export default function RecoveryStories() {
   return (
-    <section className="w-full bg-[#064C3B] py-20 sm:py-24 lg:py-28 font-sans antialiased text-[#F8F6F0] relative overflow-hidden">
+    <section className="w-full bg-[#F8F6F0] py-16 sm:py-20 lg:py-24 font-sans antialiased text-[#26332F] relative overflow-hidden">
       {/* Subtle organic line decorations */}
       <SubtleFoliageLeft />
       <SubtleFoliageRight />
@@ -138,26 +138,26 @@ export default function RecoveryStories() {
         {/* ═══════════ TOP HEADING AREA ═══════════ */}
         <div className="text-center max-w-2xl mx-auto mb-14 sm:mb-16 relative">
           {/* Eyebrow */}
-          <div className="flex items-center justify-center gap-3 text-[11px] sm:text-xs tracking-[0.22em] text-[#F8F6F0]/80 uppercase font-semibold mb-3">
-            <span className="w-8 h-[1px] bg-[#FCFBF7]/30"></span>
+          <div className="flex items-center justify-center gap-3 text-[11px] sm:text-xs tracking-[0.22em] text-[#064C3B] uppercase font-semibold mb-3">
+            <span className="w-8 h-[1px] bg-[#064C3B]/40"></span>
             REAL RECOVERY STORIES
-            <span className="w-8 h-[1px] bg-[#FCFBF7]/30"></span>
+            <span className="w-8 h-[1px] bg-[#064C3B]/40"></span>
           </div>
 
           {/* Heading */}
-          <h2 className="font-serif text-4xl sm:text-5xl lg:text-[54px] font-bold tracking-tight text-[#F8F6F0] leading-[1.12]">
+          <h2 className="font-serif text-4xl sm:text-5xl lg:text-[54px] font-bold tracking-tight text-[#26332F] leading-[1.12]">
             Every recovery <br />
-            <span className="italic font-normal text-[#E5A500]">has a story.</span>
+            <span className="italic font-normal text-[#064C3B]">has a story.</span>
           </h2>
 
           {/* Supporting paragraph */}
-          <p className="text-sm sm:text-base text-[#F8F6F0]/75 max-w-xl mx-auto mt-4 leading-relaxed font-normal">
+          <p className="text-sm sm:text-base text-stone-600 max-w-xl mx-auto mt-4 leading-relaxed font-normal">
             Explore real patient journeys and see how personalized physiotherapy and rehabilitation helped them move toward better function and everyday life.
           </p>
 
           {/* Small editorial accent note on top-right */}
           <div className="hidden lg:block absolute -top-2 right-[-140px] xl:right-[-180px] pointer-events-none select-none text-right -rotate-6">
-            <span className="font-handwriting font-['Caveat'] text-[#F8F6F0]/40 text-xl xl:text-2xl leading-tight block">
+            <span className="font-handwriting font-['Caveat'] text-[#064C3B]/70 text-xl xl:text-2xl leading-tight block">
               Real People
               <br />
               Real Progress
@@ -166,7 +166,7 @@ export default function RecoveryStories() {
         </div>
 
         {/* ═══════════ FEATURED CASE STUDY (COMPOSITION) ═══════════ */}
-        <div className="max-w-6xl mx-auto bg-[#FCFBF7] rounded-[28px] sm:rounded-[36px] overflow-hidden text-[#26332F] shadow-2xl shadow-black/20 border border-white/10">
+        <div className="max-w-6xl mx-auto bg-[#FCFBF7] rounded-[28px] sm:rounded-[36px] overflow-hidden text-[#26332F] shadow-xl shadow-stone-900/5 border border-[#DCDDD5] ring-1 ring-[#064C3B]/5">
           <div className="grid grid-cols-1 lg:grid-cols-12 items-stretch">
 
             {/* Left Image Area (approx 48%) */}
@@ -176,6 +176,9 @@ export default function RecoveryStories() {
                 alt={featuredCase.imageAlt}
                 className="w-full h-full object-cover object-center"
                 loading="lazy"
+                decoding="async"
+                width={900}
+                height={600}
               />
 
               {/* Elegant Quote Overlay in Upper-Left */}
@@ -271,7 +274,7 @@ export default function RecoveryStories() {
             {supportingCases.map((c, idx) => (
               <div
                 key={idx}
-                className="bg-[#FCFBF7] rounded-[24px] sm:rounded-[28px] p-5 sm:p-6 text-[#26332F] flex flex-col justify-between shadow-lg shadow-black/10 border border-white/10 group hover:-translate-y-1 transition-all duration-300"
+                className="bg-[#FCFBF7] rounded-[24px] sm:rounded-[28px] p-5 sm:p-6 text-[#26332F] flex flex-col justify-between shadow-md shadow-stone-900/5 border border-[#DCDDD5] group hover:-translate-y-1 hover:shadow-lg transition-all duration-300"
               >
                 <div>
                   {/* Card Image */}
@@ -281,6 +284,9 @@ export default function RecoveryStories() {
                       alt={c.imageAlt}
                       className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
                       loading="lazy"
+                      decoding="async"
+                      width={600}
+                      height={400}
                     />
                   </div>
 

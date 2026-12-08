@@ -11,6 +11,7 @@ import BranchFAQ from '../components/branches/BranchFAQ'
 import NotFound from './NotFound'
 import { getBranchBySlug, branches } from '../data/branches'
 import { doctors } from '../data/team'
+import { getImageDimensions } from '../utils/imageDimensions'
 import { createBranchClinicSchema } from '../utils/seoStructuredData'
 import {
   CheckCircle2,
@@ -135,6 +136,8 @@ export default function BranchDetail() {
                   alt={`Dr. Jha Physiotherapy clinic examination facility in ${branch.name}`}
                   className="w-full h-full object-cover object-center"
                   loading="eager"
+                  width={getImageDimensions(branch.image).width}
+                  height={getImageDimensions(branch.image).height}
                 />
                 <div className="absolute top-4 left-4">
                   <span className="px-3 py-1 rounded-full bg-white/95 text-[#064C3B] font-bold text-xs shadow-xs border border-stone-200/80">

@@ -4,6 +4,7 @@ import PageContainer from '../components/layout/PageContainer'
 import SEO from '../components/common/SEO'
 import Breadcrumbs from '../components/common/Breadcrumbs'
 import { branches } from '../data/branches'
+import { getImageDimensions } from '../utils/imageDimensions'
 import { useBranchContext } from '../context/BranchContext'
 import { CLINIC_ORGANIZATION, createBreadcrumbSchema } from '../utils/seoStructuredData'
 import { MapPin, Clock, Phone, ArrowRight, Compass } from 'lucide-react'
@@ -78,6 +79,8 @@ export default function LocationSelector() {
                       alt={`Dr. Jha clinic facility in ${branch.name}`}
                       className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
                       loading="eager"
+                      width={getImageDimensions(branch.image).width}
+                      height={getImageDimensions(branch.image).height}
                     />
                     <div className="absolute top-4 left-4">
                     </div>

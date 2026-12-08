@@ -25,6 +25,7 @@ import { caseStudies } from '../../data/caseStudies'
 import { branches } from '../../data/branches'
 import { useBranchContext } from '../../context/BranchContext'
 import LocationContextBar from './LocationContextBar'
+import { getImageDimensions } from '../../utils/imageDimensions'
 
 const allSearchItems = [
   ...conditions.map((c) => ({
@@ -394,6 +395,8 @@ export default function Navbar() {
                 src="/images/logo/logo.png"
                 alt="Dr. Jha Physiotherapy & Acupuncture Logo"
                 className="w-full h-full object-contain"
+                width={getImageDimensions('/images/logo/logo.png').width}
+                height={getImageDimensions('/images/logo/logo.png').height}
               />
             </div>
 

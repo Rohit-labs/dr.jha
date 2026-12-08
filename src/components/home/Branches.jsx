@@ -187,6 +187,9 @@ export default function OurBranches() {
                 alt="Dr. Jha Physiotherapy clinic examination and treatment area in Mira Road"
                 className="w-full h-full object-cover object-center"
                 loading="lazy"
+                decoding="async"
+                width={900}
+                height={600}
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent lg:hidden"></div>
             </div>
@@ -206,6 +209,9 @@ export default function OurBranches() {
                   alt="Physiotherapy treatment and rehabilitation room at Vasai clinic"
                   className="w-full h-full object-cover object-center group-hover:scale-[1.02] transition-transform duration-500"
                   loading="lazy"
+                  decoding="async"
+                  width={600}
+                  height={400}
                 />
               </div>
 
@@ -272,6 +278,9 @@ export default function OurBranches() {
                   alt="Clinical exercise and consultation suite at Surat clinic"
                   className="w-full h-full object-cover object-center group-hover:scale-[1.02] transition-transform duration-500"
                   loading="lazy"
+                  decoding="async"
+                  width={600}
+                  height={400}
                 />
               </div>
 

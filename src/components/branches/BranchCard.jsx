@@ -1,6 +1,7 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
 import { MapPin, Clock, Phone, ArrowRight, ExternalLink } from 'lucide-react'
+import { getImageDimensions } from '../../utils/imageDimensions'
 
 export default function BranchCard({ branch, featured = false }) {
   const {
@@ -30,6 +31,9 @@ export default function BranchCard({ branch, featured = false }) {
             alt={`Dr. Jha Physiotherapy clinic facility in ${name}`}
             className="w-full h-full object-cover object-center group-hover:scale-[1.03] transition-transform duration-500"
             loading="lazy"
+            decoding="async"
+            width={getImageDimensions(image).width}
+            height={getImageDimensions(image).height}
           />
           <div className="absolute top-4 left-4 flex items-center gap-2">
             <span

@@ -36,6 +36,27 @@
   font-family: 'Caveat', cursive;
 }
 
+.follow-prompt-enter {
+  animation: follow-prompt-enter 220ms ease-out both;
+}
+
+@keyframes follow-prompt-enter {
+  from {
+    opacity: 0;
+    transform: translateY(0.5rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .follow-prompt-enter {
+    animation: none;
+  }
+}
+
 /* Subtle custom scrollbar */
 ::-webkit-scrollbar {
   width: 6px;

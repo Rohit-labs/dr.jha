@@ -3,15 +3,15 @@ export const treatments = [
     slug: 'physiotherapy',
     name: 'Physiotherapy & Clinical Rehabilitation',
     category: 'CORE REHABILITATION',
-    image: '/images/treatments/exercise-therapy.jpeg',
+    image: '/images/treatments/exercise-therapy.webp',
     gallery: [
-      '/images/treatments/exercise-therapy.jpeg',
+      '/images/treatments/exercise-therapy.webp',
       '/images/treatments/exercise-therapy-3.jpeg'
     ],
     branchImages: {
       'mira-road': '/images/treatments/physio-mira-road.jpeg',
       'surat': '/images/treatments/exercise-therapy-2-surat.jpeg',
-      'vasai': '/images/treatments/physio-vasai.jpeg'
+      'vasai': '/images/treatments/physio-vasai.webp'
     },
     pageTitle: 'Clinical Physiotherapy & Rehabilitation | Dr. Jha Centre',
     metaDescription: 'Evidence-based physiotherapy for orthopaedic, neurological, and sports recovery. Multi-disciplinary care at Dr. Jha Centre.',
@@ -54,8 +54,8 @@ export const treatments = [
     image: '/images/treatments/acupuncture.jpeg',
     gallery: [
       '/images/treatments/acupuncture.jpeg',
-      '/images/treatments/acupuncture-2.jpeg',
-      '/images/treatments/acupuncture-3.jpeg',
+      '/images/treatments/acupuncture-2.webp',
+      '/images/treatments/acupuncture-3.webp',
       '/images/treatments/acupuncture-4.jpeg'
     ],
     branchImages: {},
@@ -181,9 +181,9 @@ export const treatments = [
     slug: 'auriculotherapy',
     name: 'Auriculotherapy (Ear Acupuncture & Ear Seeding)',
     category: 'MICROSYSTEM ACUPUNCTURE',
-    image: '/images/treatments/auriculotherapy.jpeg',
+    image: '/images/treatments/auriculotherapy.webp',
     gallery: [
-      '/images/treatments/auriculotherapy.jpeg',
+      '/images/treatments/auriculotherapy.webp',
       '/images/treatments/auriculotherapy-auricular-seed.jpeg'
     ],
     branchImages: {},
@@ -219,9 +219,9 @@ export const treatments = [
     slug: 'bloodletting-therapy',
     name: 'Bloodletting Therapy (Micro-Bleeding & Apex Pricking)',
     category: 'SPECIALIZED THERAPEUTICS',
-    image: '/images/treatments/bloodletting-therapy.jpeg',
+    image: '/images/treatments/bloodletting-therapy.webp',
     gallery: [
-      '/images/treatments/bloodletting-therapy.jpeg'
+      '/images/treatments/bloodletting-therapy.webp'
     ],
     branchImages: {},
     pageTitle: 'Bloodletting Therapy & Micro-Bleeding | Dr. Jha Centre',
@@ -259,7 +259,7 @@ export const treatments = [
     image: '/images/treatments/cosmetic-acupuncture-laser-2.jpeg',
     gallery: [
       '/images/treatments/cosmetic-acupuncture-laser-2.jpeg',
-      '/images/treatments/laser-therapy-2.jpeg'
+      '/images/treatments/laser-therapy-2.webp'
     ],
     branchImages: {
       'mira-road': '/images/treatments/cosmetic-acupuncture-laser-2.jpeg',
@@ -269,15 +269,15 @@ export const treatments = [
     branchGalleries: {
       'vasai': [
         '/images/treatments/cosmetic-acupuncture-laser-2.jpeg',
-        '/images/treatments/laser-therapy-2.jpeg'
+        '/images/treatments/laser-therapy-2.webp'
       ],
       'mira-road': [
         '/images/treatments/cosmetic-acupuncture-laser-2.jpeg',
-        '/images/treatments/laser-therapy-2.jpeg'
+        '/images/treatments/laser-therapy-2.webp'
       ],
       'surat': [
         '/images/treatments/cosmetic-acupuncture-laser-surat.jpeg',
-        '/images/treatments/laser-mira-road.jpeg'
+        '/images/treatments/laser-mira-road.webp'
       ]
     },
     pageTitle: 'Cosmetic Acupuncture & Facial LASER Therapy | Dr. Jha Centre',
@@ -312,9 +312,9 @@ export const treatments = [
     slug: 'fire-cupping',
     name: 'Fire Cupping Therapy',
     category: 'THERMAL & CUPPING MODALITY',
-    image: '/images/treatments/fire-cupping.png',
+    image: '/images/treatments/fire-cupping.webp',
     gallery: [
-      '/images/treatments/fire-cupping.png'
+      '/images/treatments/fire-cupping.webp'
     ],
     branchImages: {},
     video: '/videos/treatments/fire-cupping-video.mp4',
@@ -350,28 +350,28 @@ export const treatments = [
     slug: 'laser-therapy',
     name: 'High-Intensity & Low-Level LASER Therapy (LLLT)',
     category: 'ADVANCED ELECTRO-MODALITY',
-    image: '/images/treatments/laser-therapy-2.jpeg',
+    image: '/images/treatments/laser-therapy-2.webp',
     gallery: [
-      '/images/treatments/laser-therapy-2.jpeg',
+      '/images/treatments/laser-therapy-2.webp',
       '/images/treatments/cosmetic-acupuncture-laser-2.jpeg'
     ],
     branchImages: {
-      'mira-road': '/images/treatments/laser-therapy-2.jpeg',
-      'surat': '/images/treatments/laser-therapy-surat.jpeg',
-      'vasai': '/images/treatments/laser-therapy-2.jpeg'
+      'mira-road': '/images/treatments/laser-therapy-2.webp',
+      'surat': '/images/treatments/laser-therapy-surat.webp',
+      'vasai': '/images/treatments/laser-therapy-2.webp'
     },
     branchGalleries: {
       'vasai': [
-        '/images/treatments/laser-therapy-2.jpeg',
+        '/images/treatments/laser-therapy-2.webp',
         '/images/treatments/cosmetic-acupuncture-laser-2.jpeg'
       ],
       'mira-road': [
-        '/images/treatments/laser-therapy-2.jpeg',
+        '/images/treatments/laser-therapy-2.webp',
         '/images/treatments/cosmetic-acupuncture-laser-2.jpeg'
       ],
       'surat': [
-        '/images/treatments/laser-therapy-surat.jpeg',
-        '/images/treatments/laser-mira-road.jpeg'
+        '/images/treatments/laser-therapy-surat.webp',
+        '/images/treatments/laser-mira-road.webp'
       ]
     },
     pageTitle: 'Clinical LASER Therapy (LLLT / Photobiomodulation) | Dr. Jha Centre',
@@ -489,7 +489,7 @@ export const treatments = [
       '/images/treatments/scalp-acupuncture.jpeg'
     ],
     branchImages: {
-      'vasai': '/images/treatments/balance-rehab-vasai.jpeg'
+      'vasai': '/images/treatments/balance-rehab-vasai.webp'
     },
     pageTitle: 'Scalp Acupuncture for Neurological Recovery | Dr. Jha Centre',
     metaDescription: 'Specialized scalp acupuncture targeting cortical brain zones for stroke paralysis, Parkinson\'s, motor neuropathy, and speech recovery.',
@@ -597,15 +597,15 @@ export const treatments = [
     slug: 'exercise-therapy',
     name: 'Exercise Therapy & Functional Rehabilitation',
     category: 'CORE REHABILITATION',
-    image: '/images/treatments/exercise-therapy-vasai.jpeg',
+    image: '/images/treatments/exercise-therapy-vasai.webp',
     gallery: [
-      '/images/treatments/exercise-therapy.jpeg',
+      '/images/treatments/exercise-therapy.webp',
       '/images/treatments/exercise-therapy-3.jpeg'
     ],
     branchImages: {
       'mira-road': '/images/treatments/physio-mira-road.jpeg',
       'surat': '/images/treatments/exercise-therapy-2-surat.jpeg',
-      'vasai': '/images/treatments/exercise-therapy-vasai.jpeg'
+      'vasai': '/images/treatments/exercise-therapy-vasai.webp'
     },
     pageTitle: 'Exercise Therapy & Biomechanical Rehabilitation | Dr. Jha Centre',
     metaDescription: 'Customized therapeutic exercise, core stabilization, kinetic chain retraining, and functional movement therapy.',
@@ -639,14 +639,14 @@ export const treatments = [
     slug: 'manual-therapy',
     name: 'Manual Therapy & Joint Mobilization',
     category: 'HANDS-ON THERAPY',
-    image: '/images/treatments/manual-therapy-vasai.jpeg',
+    image: '/images/treatments/manual-therapy-vasai.webp',
     gallery: [
       '/images/treatments/exercise-therapy-3.jpeg',
       '/images/treatments/guasa-therapy-2.jpeg'
     ],
     branchImages: {
       'mira-road': '/images/treatments/physio-2-mira-road.jpeg',
-      'vasai': '/images/treatments/manual-therapy-vasai.jpeg'
+      'vasai': '/images/treatments/manual-therapy-vasai.webp'
     },
     pageTitle: 'Manual Therapy & Joint Mobilization | Dr. Jha Centre',
     metaDescription: 'Hands-on clinical manual therapy, Maitland joint mobilization, and myofascial release for stiffness and spinal alignment.',
@@ -682,7 +682,7 @@ export const treatments = [
     image: '/images/treatments/acupuncture-4.jpeg',
     gallery: [
       '/images/treatments/acupuncture-4.jpeg',
-      '/images/treatments/acupuncture-2.jpeg'
+      '/images/treatments/acupuncture-2.webp'
     ],
     branchImages: {},
     pageTitle: 'Dry Needling & Trigger Point Therapy | Dr. Jha Centre',

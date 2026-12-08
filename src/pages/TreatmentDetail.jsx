@@ -6,6 +6,7 @@ import Breadcrumbs from '../components/common/Breadcrumbs'
 import { getTreatmentBySlug, treatments } from '../data/treatments'
 import { useBranchContext } from '../context/BranchContext'
 import { createTreatmentDetailSchema } from '../utils/seoStructuredData'
+import { getImageDimensions } from '../utils/imageDimensions'
 import {
   CheckCircle2,
   Phone,
@@ -86,6 +87,9 @@ export default function TreatmentDetail() {
               src={activePhoto}
               alt={treatment.name}
               className="max-h-[75vh] w-auto max-w-full rounded-2xl object-contain shadow-2xl"
+              decoding="async"
+              width={getImageDimensions(activePhoto).width}
+              height={getImageDimensions(activePhoto).height}
             />
             <div className="mt-4 text-center">
               <p className="text-white text-sm font-medium">{treatment.name}</p>
@@ -125,6 +129,8 @@ export default function TreatmentDetail() {
                 src={activeImage}
                 alt={treatment.name}
                 className="w-full h-full object-cover"
+                width={getImageDimensions(activeImage).width}
+                height={getImageDimensions(activeImage).height}
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
               
@@ -187,6 +193,9 @@ export default function TreatmentDetail() {
                         alt={`${treatment.name} clinical session ${idx + 1}`}
                         className="w-full h-full object-cover group-hover:scale-108 transition-transform duration-500"
                         loading="lazy"
+                        decoding="async"
+                        width={getImageDimensions(photo).width}
+                        height={getImageDimensions(photo).height}
                       />
                       <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
                         <Maximize2 className="w-6 h-6 text-white drop-shadow" />

@@ -93,6 +93,8 @@ export default function CaseStudyDetail() {
               alt={cs.title}
               className="w-full h-full object-cover"
               loading="eager"
+              width={900}
+              height={600}
             />
           </div>
         )}

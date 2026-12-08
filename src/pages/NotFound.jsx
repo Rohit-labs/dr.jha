@@ -10,6 +10,7 @@ export default function NotFound() {
       <SEO
         title="Page Not Found | Dr. Jha Physiotherapy & Acupuncture Centre"
         description="The page you are looking for does not exist. Explore our clinic locations, conditions, and treatments."
+        robots="noindex, nofollow"
       />
 
       <div className="max-w-2xl mx-auto px-4 py-20 text-center space-y-6">
