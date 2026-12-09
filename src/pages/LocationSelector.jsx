@@ -1,5 +1,5 @@
 import React from 'react'
-import { Link, useNavigate } from 'react-router-dom'
+import { Link, useLocation, useNavigate } from 'react-router-dom'
 import PageContainer from '../components/layout/PageContainer'
 import SEO from '../components/common/SEO'
 import Breadcrumbs from '../components/common/Breadcrumbs'
@@ -11,7 +11,9 @@ import { MapPin, Clock, Phone, ArrowRight, Compass } from 'lucide-react'
 
 export default function LocationSelector() {
   const navigate = useNavigate()
+  const { pathname } = useLocation()
   const { switchBranch } = useBranchContext()
+  const isBranchesRoute = pathname === '/branches'
 
   const handleSelectBranch = (slug) => {
     switchBranch(slug)
@@ -32,8 +34,15 @@ export default function LocationSelector() {
   return (
     <PageContainer>
       <SEO
-        title="Our Clinic Locations | Mira Road, Vasai & Surat | Dr. Jha Centre"
-        description="Explore our specialized physiotherapy and medical acupuncture clinic locations in Mira Road East (Thane), Vasai West (Palghar), and Vesu (Surat)."
+        title={isBranchesRoute
+          ? 'Our Physiotherapy Clinic Branches | Mira Road, Vasai & Surat | Dr. Jha'
+          : 'Clinic Locations | Best Physiotherapist in Mira Road, Vasai & Surat | Dr. Jha'}
+        description={isBranchesRoute
+          ? 'Browse all three Dr. Jha Physiotherapy & Acupuncture clinic branches in Mira Road East, Vasai West, and Vesu Surat with timings, directions, and helplines.'
+          : 'Find our nearest physiotherapy and medical acupuncture clinic location in Mira Road East (Thane), Vasai West (Palghar), and Vesu (Surat).'}
+        keywords={isBranchesRoute
+          ? 'physiotherapy branches, dr jha clinic branches mira road vasai surat, physiotherapy centre near me, branch timings phone numbers'
+          : 'physiotherapy clinic locations, best physiotherapist mira road vasai surat, dr jha clinic addresses, green heritage mira road, sai arcade vasai, vesu surat'}
         canonicalUrl="https://drjhaphysio.in/locations"
         structuredData={structuredData}
       />

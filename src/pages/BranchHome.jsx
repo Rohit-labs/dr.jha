@@ -34,13 +34,23 @@ export default function BranchHome({ branchSlug: propSlug }) {
   }
 
   const structuredData = createBranchClinicSchema(branch)
+  const isRootHome = pathname === '/'
 
   return (
     <PageContainer>
       <SEO
-        title={branch.seo?.pageTitle || `Physiotherapy & Acupuncture in ${branch.name} | Dr. Jha Centre`}
-        description={branch.seo?.metaDescription || branch.description}
-        canonicalUrl={pathname === '/'
+        title={isRootHome
+          ? 'Best Physiotherapist & Acupuncture Clinic | Dr. Pranab Jha | Mira Road, Vasai & Surat'
+          : (branch.seo?.pageTitle || `Best Physiotherapist in ${branch.name} | Dr. Jha Centre`)}
+        description={isRootHome
+          ? 'Consult Dr. Pranab Jha, best physiotherapist & medical acupuncturist across Mira Road, Vasai & Surat clinics for back pain, sciatica, knee rehab & stroke recovery.'
+          : (branch.seo?.metaDescription || branch.description)}
+        keywords={isRootHome
+          ? 'best physiotherapist, dr pranab jha, dr jha physiotherapy clinic, medical acupuncture clinic, physiotherapist mira road, physiotherapist vasai, physiotherapist surat, sciatica back pain stroke rehab'
+          : branch.seo?.keywords}
+        geoRegion={isRootHome ? 'IN-MH;IN-GJ' : (branch.seo?.geoRegion || 'IN-MH')}
+        geoPlacename={isRootHome ? 'Mira Road, Thane, Vasai, Surat' : (branch.seo?.geoPlacename || branch.city)}
+        canonicalUrl={isRootHome
           ? 'https://drjhaphysio.in/'
           : branch.seo?.canonicalUrl || `https://drjhaphysio.in/${branch.slug}`}
         ogImage={branch.image}

@@ -242,11 +242,17 @@ export default function NeurologicalConditions() {
     return () => observer.disconnect()
   }, [sections])
 
+  const isNestedConditionPath = location.pathname === '/conditions/neurological-conditions'
+
   return (
     <PageContainer>
       <SEO
-        title="Neurological Conditions & Stroke Rehabilitation in Mira Road, Vasai, Surat | Dr. Jha"
-        description="Individualized physiotherapy & acupuncture supportive care for stroke, hemiplegia, Parkinson's, Bell's palsy, diabetic neuropathy & ataxia across Mira Road, Vasai, and Surat."
+        title={isNestedConditionPath
+          ? 'Neurological Conditions Directory | Stroke & Paralysis Physio | Dr. Jha'
+          : 'Neurological Conditions & Stroke Rehabilitation in Mira Road, Vasai, Surat | Dr. Jha'}
+        description={isNestedConditionPath
+          ? 'Detailed clinical directory of neurological conditions treated at Dr. Jha Centre: stroke paralysis, hemiplegia, Parkinson’s, Bell’s palsy & neuropathy across Mira Road, Vasai & Surat.'
+          : "Individualized physiotherapy & acupuncture supportive care for stroke, hemiplegia, Parkinson's, Bell's palsy, diabetic neuropathy & ataxia across Mira Road, Vasai, and Surat."}
         keywords="stroke rehabilitation mira road, bell's palsy acupuncture vasai, hemiplegia physiotherapy surat, parkinson rehab mumbai, diabetic neuropathy acupuncture, dr jha physiotherapy"
         canonicalUrl="https://drjhaphysio.in/neurological-conditions"
         structuredData={createConditionPillarSchema({

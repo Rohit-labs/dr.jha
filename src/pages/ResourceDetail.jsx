@@ -1,5 +1,5 @@
 import React from 'react'
-import { useParams, Link, Navigate } from 'react-router-dom'
+import { useParams, useLocation, Link, Navigate } from 'react-router-dom'
 import PageContainer from '../components/layout/PageContainer'
 import SEO from '../components/common/SEO'
 import Breadcrumbs from '../components/common/Breadcrumbs'
@@ -10,8 +10,10 @@ import { Clock, Phone, ArrowRight, BookOpen, Stethoscope } from 'lucide-react'
 
 export default function ResourceDetail() {
   const { slug } = useParams()
+  const { pathname } = useLocation()
   const resource = getResourceBySlug(slug)
   const { currentBranch } = useBranchContext()
+  const isResourcesPath = pathname.startsWith('/resources/')
 
   if (!resource) {
     return <Navigate to="/blogs" replace />
@@ -51,8 +53,13 @@ export default function ResourceDetail() {
   return (
     <PageContainer>
       <SEO
-        title={resource.pageTitle}
-        description={resource.metaDescription}
+        title={isResourcesPath
+          ? resource.pageTitle.replace('| Dr. Jha Centre', '| Patient Resource | Dr. Jha Centre')
+          : resource.pageTitle}
+        description={isResourcesPath
+          ? `${resource.metaDescription} Patient educational resource from Dr. Jha Physiotherapy.`
+          : resource.metaDescription}
+        keywords={resource.keywords}
         canonicalUrl={`https://drjhaphysio.in/blogs/${resource.slug}`}
         structuredData={articleStructuredData}
       />

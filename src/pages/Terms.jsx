@@ -1,5 +1,5 @@
 import React from 'react'
-import { Link } from 'react-router-dom'
+import { Link, useLocation } from 'react-router-dom'
 import PageContainer from '../components/layout/PageContainer'
 import SEO from '../components/common/SEO'
 import Breadcrumbs from '../components/common/Breadcrumbs'
@@ -20,6 +20,8 @@ import {
 } from 'lucide-react'
 
 export default function Terms() {
+  const { pathname } = useLocation()
+  const isTermsFullAlias = pathname === '/terms-and-conditions'
   const termsStructuredData = {
     '@context': 'https://schema.org',
     '@graph': [
@@ -41,8 +43,13 @@ export default function Terms() {
   return (
     <PageContainer>
       <SEO
-        title="Terms & Conditions for Patients | Dr. Jha Centre"
-        description="Review the patient terms and conditions, healthcare authorization, tele-consultation policies, and data privacy guidelines for Dr. Jha Physiotherapy & Acupuncture Centre."
+        title={isTermsFullAlias
+          ? 'Patient Terms and Conditions & Clinic Policies | Dr. Jha Centre'
+          : 'Terms & Conditions for Patients | Dr. Jha Physiotherapy & Acupuncture'}
+        description={isTermsFullAlias
+          ? 'Read the complete patient terms and conditions, clinical consent policies & tele-consultation guidelines for Dr. Jha Physiotherapy across Mira Road, Vasai & Surat.'
+          : 'Review patient terms, healthcare authorization, tele-consultation protocols & data privacy guidelines at Dr. Jha Physiotherapy & Acupuncture Centre.'}
+        keywords="dr jha terms and conditions, physiotherapy patient consent policies, tele-consultation guidelines privacy, mira road vasai surat"
         canonicalUrl="https://drjhaphysio.in/terms"
         structuredData={termsStructuredData}
       />

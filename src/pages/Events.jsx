@@ -31,8 +31,9 @@ export default function Events() {
   return (
     <PageContainer>
       <SEO
-        title="Events & Workshops | Dr. Jha Physiotherapy & Acupuncture"
-        description="Stay connected with upcoming events, workshops and activities from Dr. Jha Centre across Mira Road, Vasai, and Surat."
+        title="Clinic Events, Workshops & Camps | Dr. Jha Physiotherapy & Acupuncture"
+        description="Upcoming physiotherapy workshops, spine wellness camps, acupuncture awareness sessions & community events by Dr. Jha Centre in Mira Road, Vasai & Surat."
+        keywords="physiotherapy events workshops, dr jha health camps mira road vasai surat, acupuncture seminars, community spine wellness dr jha"
         canonicalUrl="https://drjhaphysio.in/events"
         structuredData={structuredData}
       />

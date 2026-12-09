@@ -77,6 +77,7 @@ export default function Treatments({ categorySlug }) {
       <SEO
         title={seo.pageTitle}
         description={seo.metaDescription}
+        keywords={seo.keywords}
         canonicalUrl={seo.canonicalUrl}
         structuredData={structuredData}
       />

@@ -7,22 +7,25 @@ import { createBranchClinicSchema } from '../utils/seoStructuredData'
 
 const niches = {
   'neuro-rehab-mira-road': {
-    title: 'Neuro Rehabilitation in Mira Road',
-    description: 'Personalized neurological physiotherapy in Mira Road for stroke recovery, balance, mobility, and functional independence.',
+    title: 'Best Neuro Rehabilitation Physiotherapist in Mira Road',
+    description: 'Specialized neurological rehabilitation physiotherapy in Mira Road at Dr. Jha Centre for stroke recovery, paralysis, balance, gait retraining, and functional independence.',
+    keywords: 'neuro rehab mira road, best neurological physiotherapist mira road, stroke paralysis rehabilitation mira road, balance gait training mira road, parkinsons physiotherapy mira road, dr pranab jha',
     heading: 'Neuro Rehabilitation',
     intro: 'Structured, goal-led rehabilitation for people rebuilding movement and confidence after neurological illness or injury.',
     services: ['Stroke and paralysis rehabilitation', 'Balance and gait retraining', 'Parkinson’s and neurodegenerative care', 'Functional strength and mobility training']
   },
   'acupuncture-mira-road': {
-    title: 'Medical Acupuncture in Mira Road',
-    description: 'Medical acupuncture in Mira Road for persistent pain, muscle tension, nerve irritation, and rehabilitation support at Dr. Jha Centre.',
+    title: 'Best Medical Acupuncture Clinic in Mira Road',
+    description: 'Certified medical acupuncture in Mira Road by Dr. Pranab Jha for sciatica, chronic back and neck pain, nerve irritation, myofascial trigger points & pain relief.',
+    keywords: 'acupuncture mira road, best medical acupuncturist mira road, acupuncture clinic mira road east, sciatica acupuncture mira road, chronic pain relief acupuncture mira road, dry needling mira road',
     heading: 'Medical Acupuncture',
     intro: 'Clinician-led acupuncture integrated with assessment, movement therapy, and practical recovery guidance.',
     services: ['Chronic back and neck pain', 'Sciatica and nerve irritation', 'Trigger point and myofascial pain', 'Acupuncture-supported rehabilitation']
   },
   'stroke-recovery-mira-road': {
-    title: 'Stroke Recovery Physiotherapy in Mira Road',
-    description: 'Stroke recovery physiotherapy in Mira Road focused on safe mobility, balance, strength, and everyday independence.',
+    title: 'Best Stroke Recovery Physiotherapy in Mira Road',
+    description: 'Dedicated post-stroke recovery physiotherapy in Mira Road for hemiplegia, paralysis mobilization, walking balance, upper-limb control & caregiver-guided neuro rehab.',
+    keywords: 'stroke recovery mira road, best stroke physiotherapy mira road, paralysis rehabilitation mira road, hemiplegia physio mira road east, neuro physiotherapy mira road, dr jha stroke clinic',
     heading: 'Stroke Recovery',
     intro: 'A progressive rehabilitation pathway focused on meaningful daily tasks, safe movement, and measurable functional gains.',
     services: ['Post-stroke mobility assessment', 'Gait and balance retraining', 'Upper-limb and coordination practice', 'Caregiver-informed home programmes']
@@ -47,7 +50,15 @@ export default function NicheLanding({ slug }) {
 
   return (
     <PageContainer>
-      <SEO title={`${niche.title} | Dr. Jha Centre`} description={niche.description} canonicalUrl={`https://drjhaphysio.in/${slug}`} structuredData={createBranchClinicSchema(branch)} />
+      <SEO
+        title={`${niche.title} | Dr. Jha Centre`}
+        description={niche.description}
+        keywords={niche.keywords}
+        geoRegion="IN-MH"
+        geoPlacename="Mira Road East, Thane, Maharashtra"
+        canonicalUrl={`https://drjhaphysio.in/${slug}`}
+        structuredData={createBranchClinicSchema(branch)}
+      />
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-14">
         <Breadcrumbs items={[{ label: 'Mira Road', href: '/mira-road' }, { label: niche.heading }]} />
         <div className="max-w-3xl mt-10">

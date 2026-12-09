@@ -136,8 +136,11 @@ export const branches = [
       }
     ],
     seo: {
-      pageTitle: 'Physiotherapy & Acupuncture in Mira Road | Dr. Jha Centre',
-      metaDescription: 'Visit Dr. Jha Physiotherapy & Acupuncture Centre in Mira Road. Specialized orthopaedic, neurological, and sports rehabilitation care.',
+      pageTitle: 'Best Physiotherapist in Mira Road | Dr. Jha Physiotherapy & Acupuncture',
+      metaDescription: 'Consult the best physiotherapist in Mira Road East at Dr. Jha Physiotherapy & Acupuncture near Shanti Park for back pain, sciatica, knee pain & stroke neuro rehab.',
+      keywords: 'best physiotherapist in mira road, physiotherapist mira road, physiotherapy clinic mira road east, dr jha physiotherapy mira road, medical acupuncture mira road, back pain sciatica treatment mira road, shanti park mira road',
+      geoRegion: 'IN-MH',
+      geoPlacename: 'Mira Road East, Thane, Maharashtra',
       canonicalUrl: 'https://drjhaphysio.in/mira-road'
     }
   },
@@ -257,8 +260,11 @@ export const branches = [
       }
     ],
     seo: {
-      pageTitle: 'Physiotherapy & Acupuncture in Vasai | Dr. Jha Centre',
-      metaDescription: 'Dr. Jha Physiotherapy & Acupuncture Centre in Vasai West. Personalized rehabilitation, chronic pain relief, and functional movement care.',
+      pageTitle: 'Best Physiotherapist in Vasai | Dr. Jha Physiotherapy & Acupuncture',
+      metaDescription: 'Visit the best physiotherapist in Vasai West near Vasai Road Station. Dr. Jha Physiotherapy & Acupuncture offers spine, sciatica, joint & post-surgery rehab in Vasai.',
+      keywords: 'best physiotherapist in vasai, physiotherapist vasai west, physiotherapy clinic vasai, dr jha physiotherapy vasai, medical acupuncture vasai, palghar physiotherapy, sciatica back pain vasai',
+      geoRegion: 'IN-MH',
+      geoPlacename: 'Vasai West, Palghar, Maharashtra',
       canonicalUrl: 'https://drjhaphysio.in/vasai'
     }
   },
@@ -373,8 +379,11 @@ export const branches = [
       }
     ],
     seo: {
-      pageTitle: 'Physiotherapy & Acupuncture in Surat | Dr. Jha Centre',
-      metaDescription: 'Premier physiotherapy and acupuncture clinic in Vesu, Surat. Advanced rehabilitation, pain relief, and personalized therapy plans.',
+      pageTitle: 'Best Physiotherapist in Surat | Dr. Jha Physiotherapy & Acupuncture Vesu',
+      metaDescription: 'Consult the best physiotherapist in Surat at Dr. Jha Physiotherapy & Acupuncture, Vesu Main Road. Expert sports rehab, laser therapy, spine care & acupuncture.',
+      keywords: 'best physiotherapist in surat, physiotherapist vesu surat, physiotherapy clinic surat, dr jha physiotherapy surat, medical acupuncture surat, sports injury physiotherapy vesu, laser therapy surat',
+      geoRegion: 'IN-GJ',
+      geoPlacename: 'Vesu, Surat, Gujarat',
       canonicalUrl: 'https://drjhaphysio.in/surat'
     }
   }

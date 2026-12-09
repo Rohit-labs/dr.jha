@@ -1,5 +1,5 @@
 import React, { useState, useMemo } from 'react'
-import { Link } from 'react-router-dom'
+import { Link, useLocation } from 'react-router-dom'
 import PageContainer from '../components/layout/PageContainer'
 import SEO from '../components/common/SEO'
 import Breadcrumbs from '../components/common/Breadcrumbs'
@@ -20,6 +20,8 @@ import {
 } from 'lucide-react'
 
 export default function FAQs() {
+  const { pathname } = useLocation()
+  const isFaqAlias = pathname === '/faq'
   const { currentBranch } = useBranchContext()
   const [selectedCategory, setSelectedCategory] = useState('all')
   const [openFaqId, setOpenFaqId] = useState(1) // Open first FAQ by default
@@ -55,8 +57,15 @@ export default function FAQs() {
   return (
     <PageContainer>
       <SEO
-        title="Frequently Asked Questions (FAQs) | Dr. Jha Physiotherapy & Acupuncture"
-        description="Find answers to common questions about physiotherapy, medical acupuncture, session duration, stroke rehab, laser therapy, shockwave therapy, clinic locations, and appointment bookings."
+        title={isFaqAlias
+          ? 'Physiotherapy & Acupuncture FAQ | Dr. Jha Centre Mira Road, Vasai & Surat'
+          : 'Frequently Asked Questions (FAQs) | Dr. Jha Physiotherapy & Acupuncture'}
+        description={isFaqAlias
+          ? 'Quick FAQ answers about physiotherapy treatment, acupuncture safety, session pricing, clinic hours & bookings at Dr. Jha Centre in Mira Road, Vasai & Surat.'
+          : 'Find answers to common questions about physiotherapy, medical acupuncture, session duration, stroke rehab, laser therapy, shockwave therapy & clinic locations.'}
+        keywords={isFaqAlias
+          ? 'physiotherapy faq, acupuncture questions answers, dr jha clinic faq mira road vasai surat'
+          : 'physiotherapy faqs, medical acupuncture safety faq, dr jha physiotherapy questions, session duration stroke rehab mira road vasai surat'}
         canonicalUrl="https://drjhaphysio.in/faqs"
         structuredData={structuredData}
       />

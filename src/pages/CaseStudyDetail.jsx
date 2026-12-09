@@ -59,6 +59,7 @@ export default function CaseStudyDetail() {
       <SEO
         title={cs.pageTitle}
         description={cs.metaDescription}
+        keywords={cs.keywords}
         canonicalUrl={`https://drjhaphysio.in/case-studies/${cs.slug}`}
         ogImage={cs.image}
         structuredData={structuredData}

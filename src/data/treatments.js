@@ -13,8 +13,9 @@ export const treatments = [
       'surat': '/images/treatments/exercise-therapy-2-surat.jpeg',
       'vasai': '/images/treatments/physio-vasai.webp'
     },
-    pageTitle: 'Clinical Physiotherapy & Rehabilitation | Dr. Jha Centre',
-    metaDescription: 'Evidence-based physiotherapy for orthopaedic, neurological, and sports recovery. Multi-disciplinary care at Dr. Jha Centre.',
+    pageTitle: 'Clinical Physiotherapy & Rehabilitation | Mira Road, Vasai & Surat | Dr. Jha',
+    metaDescription: 'Evidence-based clinical physiotherapy for back pain, sciatica, knee arthritis, neuro & sports recovery at Dr. Jha Centre across Mira Road, Vasai & Surat.',
+    keywords: 'physiotherapy, clinical physiotherapy rehabilitation, best physiotherapist mira road vasai surat, orthopedic neuro sports physio, dr jha physiotherapy',
     shortDescription: 'Comprehensive manual therapy, neuromuscular re-education, and individualized corrective exercises.',
     overview: 'Our physiotherapy services combine thorough biomechanical assessment with individualized manual therapy, joint mobilization, and progressive movement retraining. We address root mechanical dysfunctions to restore full functional independence and long-term joint health.',
     benefits: [
@@ -59,8 +60,9 @@ export const treatments = [
       '/images/treatments/acupuncture-4.jpeg'
     ],
     branchImages: {},
-    pageTitle: 'Medical Acupuncture & Pain Management | Dr. Jha Centre',
-    metaDescription: 'Clinically administered medical acupuncture and dry needling for chronic pain, sciatica, and neuromuscular conditions at Dr. Jha Centre.',
+    pageTitle: 'Medical Acupuncture & Pain Management | Mira Road, Vasai & Surat | Dr. Jha',
+    metaDescription: 'Clinically supervised medical acupuncture for chronic back pain, sciatica, nerve pain & migraines at Dr. Jha Centre in Mira Road, Vasai & Surat.',
+    keywords: 'medical acupuncture, acupuncture clinic mira road vasai surat, best acupuncturist, sciatica chronic pain acupuncture, dr pranab jha acupuncture',
     shortDescription: 'Sterile fine-needle therapy stimulating neuro-endocrine pathways for profound natural pain modulation.',
     overview: 'Medical acupuncture uses ultra-fine single-use sterile needles inserted into specific anatomical and neuro-meridian points. Dr. Pranab Jha integrates traditional acupuncture principles with modern neurophysiology to release stubborn muscular trigger points and calm overactive pain pathways.',
     benefits: [
@@ -103,8 +105,9 @@ export const treatments = [
     ],
     branchImages: {},
     video: '/videos/treatments/cupping-therapy-video.mp4',
-    pageTitle: 'Dry Cupping Therapy | Dr. Jha Physiotherapy & Acupuncture',
-    metaDescription: 'Professional dry cupping therapy and myofascial decompression for muscle tightness, spasm, and circulation enhancement.',
+    pageTitle: 'Dry Cupping Therapy & Myofascial Release | Mira Road, Vasai & Surat | Dr. Jha',
+    metaDescription: 'Clinical dry cupping therapy and myofascial decompression for muscle tightness, spasm & athletic recovery at Dr. Jha Centre in Mira Road, Vasai & Surat.',
+    keywords: 'dry cupping therapy, myofascial decompression cupping mira road vasai surat, muscle spasm cupping physio, sports cupping dr jha',
     shortDescription: 'Negative pressure suction cups applied along tight myofascial planes to decompress tissues and boost blood flow.',
     overview: 'Dry cupping therapy involves placing specialized therapeutic suction cups on the skin along myofascial trigger points and meridians. By creating negative pressure, cupping gently lifts muscle layers, separates adhered fascial tissue, and surges oxygenated blood into chronically tight areas.',
     benefits: [
@@ -145,8 +148,9 @@ export const treatments = [
     ],
     branchImages: {},
     video: '/videos/treatments/cupping-therapy-video.mp4',
-    pageTitle: 'Wet Cupping Therapy (Hijama) | Dr. Jha Centre',
-    metaDescription: 'Clinical wet cupping (Hijama) under strict sterile conditions for deep pain relief, systemic detoxification, and micro-circulation.',
+    pageTitle: 'Wet Cupping Therapy (Hijama) Clinic | Mira Road, Vasai & Surat | Dr. Jha',
+    metaDescription: 'Sterile clinical wet cupping (Hijama) therapy for chronic pain, sciatica, migraine relief & detoxification at Dr. Jha Centre in Mira Road, Vasai & Surat.',
+    keywords: 'wet cupping therapy, hijama cupping clinic mira road vasai surat, sterile hijama detox, pain relief hijama dr jha centre',
     shortDescription: 'Sterile micro-incisions with targeted vacuum suction to evacuate stagnant blood and metabolic toxins.',
     overview: 'Wet cupping (Hijama) is a time-honoured therapeutic technique performed under strict aseptic medical protocols. Following initial dry cupping, micro-superficial scratches are made on specific reflex points, and suction is reapplied to draw out localized stagnant blood, inflammatory mediators, and cellular wastes.',
     benefits: [
@@ -187,8 +191,9 @@ export const treatments = [
       '/images/treatments/auriculotherapy-auricular-seed.jpeg'
     ],
     branchImages: {},
-    pageTitle: 'Auriculotherapy & Ear Acupuncture | Dr. Jha Centre',
-    metaDescription: 'Clinically proven ear acupuncture and vaccaria ear seed therapy for addiction, neurological conditions, pain relief, and insomnia.',
+    pageTitle: 'Auriculotherapy & Ear Acupuncture | Mira Road, Vasai & Surat | Dr. Jha',
+    metaDescription: "Clinical auriculotherapy and ear seed acupuncture for Bell's palsy, insomnia, migraines & pain relief at Dr. Jha Centre in Mira Road, Vasai & Surat.",
+    keywords: 'auriculotherapy, ear acupuncture ear seeds mira road vasai surat, insomnia migraine ear therapy, bells palsy auriculotherapy dr jha',
     shortDescription: 'Microsystem ear stimulation using fine needles or herbal seeds targeting somatic reflex zones across the body.',
     overview: 'Auriculotherapy is a specialized microsystem therapy where the entire human body is mapped onto the ear. By stimulating specific reflex points on the external ear using micro-needles or natural Vaccaria seeds, neurological reflex loops are activated in the vagus and trigeminal nerves to modulate systemic pain and autonomic functions.',
     benefits: [
@@ -224,8 +229,9 @@ export const treatments = [
       '/images/treatments/bloodletting-therapy.webp'
     ],
     branchImages: {},
-    pageTitle: 'Bloodletting Therapy & Micro-Bleeding | Dr. Jha Centre',
-    metaDescription: 'Targeted ear apex and micro-meridian bloodletting therapy for acute hypertension, febrile disorders, and inflammatory relief.',
+    pageTitle: 'Bloodletting Therapy & Micro-Bleeding | Mira Road, Vasai & Surat | Dr. Jha',
+    metaDescription: 'Targeted ear apex and micro-meridian bloodletting therapy for acute migraines, trigeminal neuralgia & inflammatory relief at Dr. Jha Centre.',
+    keywords: 'bloodletting therapy acupuncture, ear apex micro bleeding mira road vasai surat, migraine trigeminal neuralgia acupuncture, dr jha centre',
     shortDescription: 'Precision release of a few drops of blood from reflex nodes (e.g. ear apex) to quickly vent pathogenic heat and lower blood pressure.',
     overview: 'Bloodletting therapy in medical acupuncture is a rapid, targeted micro-procedure where sterile lancets express 2 to 5 micro-drops of blood from specific extremities or ear apex (Erjian). This immediately clears acute vascular stagnation, reduces intracranial tension, and quells internal inflammatory heat.',
     benefits: [
@@ -280,8 +286,9 @@ export const treatments = [
         '/images/treatments/laser-mira-road.webp'
       ]
     },
-    pageTitle: 'Cosmetic Acupuncture & Facial LASER Therapy | Dr. Jha Centre',
-    metaDescription: 'Non-surgical facial rejuvenation, anti-aging collagen stimulation, and facial toning combining gentle acupuncture with red LASER therapy.',
+    pageTitle: 'Cosmetic Acupuncture & Facial LASER Therapy | Mira Road, Vasai & Surat | Dr. Jha',
+    metaDescription: 'Non-surgical cosmetic acupuncture & facial red LASER therapy for collagen toning, acne & facial nerve recovery at Dr. Jha Centre in Mira Road, Vasai & Surat.',
+    keywords: 'cosmetic acupuncture, facial laser rejuvenation mira road vasai surat, non surgical facial acupuncture, anti aging skin care dr jha',
     shortDescription: 'Holistic anti-aging treatment combining micro-needles and red photobiomodulation to boost natural collagen synthesis.',
     overview: 'Cosmetic Acupuncture paired with Low-Level Red LASER therapy is a non-invasive, surgery-free facial rejuvenation system. Micro-fine Japanese facial needles stimulate dermal fibroblasts to produce fresh elastin and collagen, while red LASER light energizes cellular mitochondria for youthful, radiant skin.',
     benefits: [
@@ -318,8 +325,9 @@ export const treatments = [
     ],
     branchImages: {},
     video: '/videos/treatments/fire-cupping-video.mp4',
-    pageTitle: 'Fire Cupping Therapy | Dr. Jha Centre',
-    metaDescription: 'Traditional fire cupping using glass cups to warm meridians, disperse deep joint cold, and relieve severe muscular tension.',
+    pageTitle: 'Fire Cupping Therapy | Mira Road, Vasai & Surat | Dr. Jha Centre',
+    metaDescription: 'Traditional glass fire cupping therapy to warm meridians, release frozen shoulder & relieve deep muscular tension at Dr. Jha Centre in Mira Road, Vasai & Surat.',
+    keywords: 'fire cupping therapy, glass fire cupping mira road vasai surat, frozen shoulder back pain cupping, traditional acupuncture cupping dr jha',
     shortDescription: 'Glass cups heated with flame to produce deep negative thermal suction, expelling cold-dampness from muscles.',
     overview: 'Fire cupping is a classical modality utilizing thick glass cups and a swift flame to consume oxygen and generate vacuum. The combined thermal warmth and suction expands micro-vessels deep within the muscular sheath, providing intense therapeutic warmth that expels joint stiffness.',
     benefits: [
@@ -374,8 +382,9 @@ export const treatments = [
         '/images/treatments/laser-mira-road.webp'
       ]
     },
-    pageTitle: 'Clinical LASER Therapy (LLLT / Photobiomodulation) | Dr. Jha Centre',
-    metaDescription: 'Advanced photobiomodulation and cold laser therapy for cellular tissue repair, nerve regeneration, and inflammation reduction.',
+    pageTitle: 'Clinical LASER Therapy (LLLT Photobiomodulation) | Mira Road, Vasai & Surat | Dr. Jha',
+    metaDescription: 'High-intensity & cold LASER therapy (LLLT) for accelerated tissue healing, nerve regeneration & inflammation relief at Dr. Jha Centre in Mira Road, Vasai & Surat.',
+    keywords: 'laser therapy physiotherapy, lllt photobiomodulation mira road vasai surat, cold laser nerve pain relief, tendon healing laser dr jha',
     shortDescription: 'Monochromatic coherent laser beams penetrating deep into damaged tissues to accelerate cellular ATP production.',
     overview: 'Low-Level Laser Therapy (LLLT) and High-Intensity Laser Therapy utilize specific medical wavelengths of light (650nm – 830nm) to stimulate cytochrome c oxidase within cellular mitochondria. This accelerates cellular ATP synthesis, speeds tissue repair, and dampens pain transmission.',
     benefits: [
@@ -413,8 +422,9 @@ export const treatments = [
     branchImages: {
       'surat': '/images/treatments/shockwave-therapy-2-surat.jpeg'
     },
-    pageTitle: 'Extracorporeal Shockwave Therapy (ESWT) | Dr. Jha Centre',
-    metaDescription: 'High-energy acoustic radial shockwave therapy for chronic heel spurs, calcific tendinitis, and stubborn tendinopathies.',
+    pageTitle: 'Extracorporeal Shockwave Therapy (ESWT) | Mira Road, Vasai & Surat | Dr. Jha',
+    metaDescription: 'Radial shockwave therapy (ESWT) for chronic plantar fasciitis, heel spurs, calcific shoulder & stubborn tendinopathy at Dr. Jha Centre in Mira Road, Vasai & Surat.',
+    keywords: 'shockwave therapy eswt, heel spur plantar fasciitis shockwave mira road vasai surat, calcific tendinitis physiotherapy, dr jha centre',
     shortDescription: 'High-energy acoustic pulses breaking down calcifications and triggering neo-vascularization in chronic tendons.',
     overview: 'Shockwave Therapy (ESWT) delivers focused radial acoustic waves into chronic, unhealed connective tissues. The mechanical micro-trauma stimulates blood vessel formation (neo-angiogenesis), breaks down stubborn calcific deposits, and prompts the body\'s natural healing cascade.',
     benefits: [
@@ -452,8 +462,9 @@ export const treatments = [
       '/images/treatments/guasa-therapy-3.jpeg'
     ],
     branchImages: {},
-    pageTitle: 'Gua Sha & IASTM Soft Tissue Therapy | Dr. Jha Centre',
-    metaDescription: 'Instrument-Assisted Soft Tissue Mobilization (IASTM) and Gua Sha scraping for breaking scar tissue and relieving chronic myofascial restriction.',
+    pageTitle: 'Gua Sha & IASTM Soft Tissue Therapy | Mira Road, Vasai & Surat | Dr. Jha',
+    metaDescription: 'Clinical Gua Sha scraping and IASTM soft tissue mobilization to break scar tissue, neck stiffness & myofascial adhesions at Dr. Jha Centre.',
+    keywords: 'gua sha therapy, iastm soft tissue mobilization mira road vasai surat, fascia scraping physiotherapy, chronic neck stiffness relief dr jha',
     shortDescription: 'Specialized clinical scraping tools gliding along muscle contours to break adhesions and enhance micro-perfusion.',
     overview: 'Gua Sha (and modern IASTM) is an instrument-assisted manual therapy where ergonomic medical-grade tools are gently stroked along muscular contours and fascial planes. This creates therapeutic micro-friction that breaks down restricted fibrous scar tissue and restores gliding movement between muscle fibers.',
     benefits: [
@@ -491,8 +502,9 @@ export const treatments = [
     branchImages: {
       'vasai': '/images/treatments/balance-rehab-vasai.webp'
     },
-    pageTitle: 'Scalp Acupuncture for Neurological Recovery | Dr. Jha Centre',
-    metaDescription: 'Specialized scalp acupuncture targeting cortical brain zones for stroke paralysis, Parkinson\'s, motor neuropathy, and speech recovery.',
+    pageTitle: 'Scalp Acupuncture for Neurological Recovery | Mira Road, Vasai & Surat | Dr. Jha',
+    metaDescription: "Specialized neurological scalp acupuncture targeting cortical motor zones for stroke paralysis, Parkinson's & neuropathy at Dr. Jha Centre in Mira Road, Vasai & Surat.",
+    keywords: 'scalp acupuncture, neuro acupuncture stroke mira road vasai surat, paralysis parkinsons acupuncture, cortical motor stimulation dr jha',
     shortDescription: 'Specialized micro-needling over cerebral cortex projection zones on the scalp to facilitate neuroplastic brain reorganization.',
     overview: 'Scalp Acupuncture is a modern neuro-acupuncture modality integrating classical meridian needling with cortical cerebral localization. By inserting fine needles horizontally into specific functional scalp zones corresponding to motor, sensory, speech, and balance centers, scalp acupuncture stimulates neuroplastic reorganization in recovering neurological patients.',
     benefits: [
@@ -528,8 +540,9 @@ export const treatments = [
       '/images/treatments/moxibustion-therapy.jpeg'
     ],
     branchImages: {},
-    pageTitle: 'Moxibustion Therapy & Herbal Thermal Care | Dr. Jha Centre',
-    metaDescription: 'Therapeutic moxibustion applying warm herbal Artemisia heat along acupuncture points to invigorate blood, expel cold, and boost immunity.',
+    pageTitle: 'Moxibustion Therapy & Herbal Thermal Care | Mira Road, Vasai & Surat | Dr. Jha',
+    metaDescription: 'Therapeutic Artemisia moxibustion heat therapy along acupoints for arthritis joint stiffness, lumbar weakness & circulation at Dr. Jha Centre.',
+    keywords: 'moxibustion therapy, herbal moxa acupuncture mira road vasai surat, knee osteoarthritis thermal therapy, traditional moxibustion dr jha',
     shortDescription: 'Controlled burning of compressed therapeutic herbal moxa over key acupoints to deliver deeply penetrating infrared warmth.',
     overview: 'Moxibustion is a traditional thermal modality involving the warming of specific acupuncture points using dried, compressed Artemisia vulgaris (mugwort). The unique far-infrared spectrum emitted by moxa penetrates deep into joints and muscles, boosting circulation, easing cold-aggravated pain, and strengthening immunity.',
     benefits: [
@@ -565,8 +578,9 @@ export const treatments = [
       '/images/treatments/ginger-moxibustion.jpeg'
     ],
     branchImages: {},
-    pageTitle: 'Ginger Moxibustion Therapy | Dr. Jha Centre',
-    metaDescription: 'Specialized indirect moxibustion over fresh ginger slices for synergistic herbal warmth, arthritis relief, and deep digestive soothing.',
+    pageTitle: 'Ginger Moxibustion Therapy | Mira Road, Vasai & Surat | Dr. Jha Centre',
+    metaDescription: 'Specialized indirect ginger moxibustion thermal care for degenerative knee arthritis, chronic lumbar spondylosis & digestive coldness at Dr. Jha Centre.',
+    keywords: 'ginger moxibustion therapy, indirect moxa arthritis relief mira road vasai surat, joint stiffness thermal acupuncture, dr jha centre',
     shortDescription: 'Moxa cones placed atop perforated fresh ginger slices to infuse therapeutic gingerol and far-infrared warmth into joints.',
     overview: 'Ginger Moxibustion is an advanced indirect moxibustion method where moxa cones are burned atop fresh, perforated ginger slices placed over specific acupoints. The spicy, warming properties of fresh gingerol combined with moxa heat synergistically dispel deep-seated cold and relieve obstinate joint inflammation.',
     benefits: [
@@ -607,8 +621,9 @@ export const treatments = [
       'surat': '/images/treatments/exercise-therapy-2-surat.jpeg',
       'vasai': '/images/treatments/exercise-therapy-vasai.webp'
     },
-    pageTitle: 'Exercise Therapy & Biomechanical Rehabilitation | Dr. Jha Centre',
-    metaDescription: 'Customized therapeutic exercise, core stabilization, kinetic chain retraining, and functional movement therapy.',
+    pageTitle: 'Exercise Therapy & Biomechanical Rehab | Mira Road, Vasai & Surat | Dr. Jha',
+    metaDescription: 'Supervised therapeutic exercise therapy, core stabilization, kinetic chain retraining & post-injury strength rehab at Dr. Jha Centre in Mira Road, Vasai & Surat.',
+    keywords: 'exercise therapy physiotherapy, biomechanical rehabilitation mira road vasai surat, core stability posture training, sports strength rehab dr jha',
     shortDescription: 'Supervised progressive resistance, joint loading, and postural stabilization tailored to your biomechanical profile.',
     overview: 'Exercise therapy is the cornerstone of long-term orthopaedic and neurological recovery. Our physiotherapists design customized kinetic movement programs focusing on motor control, core stability, eccentric tendon loading, and joint alignment to prevent reinjury and build resilience.',
     benefits: [
@@ -648,8 +663,9 @@ export const treatments = [
       'mira-road': '/images/treatments/physio-2-mira-road.jpeg',
       'vasai': '/images/treatments/manual-therapy-vasai.webp'
     },
-    pageTitle: 'Manual Therapy & Joint Mobilization | Dr. Jha Centre',
-    metaDescription: 'Hands-on clinical manual therapy, Maitland joint mobilization, and myofascial release for stiffness and spinal alignment.',
+    pageTitle: 'Manual Therapy & Joint Mobilization | Mira Road, Vasai & Surat | Dr. Jha',
+    metaDescription: 'Hands-on Maitland manual therapy, joint mobilization & myofascial release for neck pain, frozen shoulder & spinal stiffness at Dr. Jha Centre.',
+    keywords: 'manual therapy physiotherapy, joint mobilization maitland mira road vasai surat, myofascial release spine care, frozen shoulder mobilization dr jha',
     shortDescription: 'Skilled hands-on techniques to free stiff joints, break soft-tissue adhesions, and restore smooth movement.',
     overview: 'Manual therapy encompasses specialized hands-on clinical techniques including joint mobilizations, sustained traction, passive accessory glides, and myofascial release. It is designed to quickly restore pain-free joint play and ease restricted connective tissues.',
     benefits: [
@@ -685,8 +701,9 @@ export const treatments = [
       '/images/treatments/acupuncture-2.webp'
     ],
     branchImages: {},
-    pageTitle: 'Dry Needling & Trigger Point Therapy | Dr. Jha Centre',
-    metaDescription: 'Certified dry needling for stubborn knots, muscle spasm, and myofascial pain syndrome at Dr. Jha Centre.',
+    pageTitle: 'Dry Needling & Trigger Point Therapy | Mira Road, Vasai & Surat | Dr. Jha',
+    metaDescription: 'Certified myofascial dry needling therapy for stubborn muscle knots, trigger point spasm & sports pain relief at Dr. Jha Centre in Mira Road, Vasai & Surat.',
+    keywords: 'dry needling therapy, trigger point physiotherapy mira road vasai surat, myofascial pain spasm release, sports dry needling dr jha',
     shortDescription: 'Precision intramuscular needle stimulation targeting myofascial trigger points to release chronic knots.',
     overview: 'Dry needling involves inserting a fine filiform needle directly into myofascial trigger points (knots) within taut muscle bands. This produces a local twitch response that rapidly normalizes biochemical inflammation, relaxes contracted fibers, and restores normal muscle length.',
     benefits: [

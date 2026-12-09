@@ -343,11 +343,22 @@ export default function OrthopaedicConditions() {
     return () => observer.disconnect()
   }, [sections])
 
+  const isMusculoskeletalAlias = location.pathname === '/orthopaedic-musculoskeletal-conditions'
+  const isNestedOrthoAlias = location.pathname === '/conditions/orthopaedic-conditions'
+
   return (
     <PageContainer>
       <SEO
-        title="Orthopaedic Physiotherapy, Sciatica & Joint Pain Relief | Dr. Jha (Mira Road, Vasai, Surat)"
-        description="Evidence-based physiotherapy & acupuncture for sciatica, slip disc, cervical spondylosis, frozen shoulder, knee arthritis & sports injuries across Mira Road, Vasai, and Surat."
+        title={isMusculoskeletalAlias
+          ? 'Orthopaedic & Musculoskeletal Pain Physiotherapy | Dr. Jha (Mira Road, Vasai, Surat)'
+          : isNestedOrthoAlias
+          ? 'Orthopaedic Conditions Directory | Spine, Knee & Shoulder Rehab | Dr. Jha'
+          : 'Orthopaedic Physiotherapy, Sciatica & Joint Pain Relief | Dr. Jha (Mira Road, Vasai, Surat)'}
+        description={isMusculoskeletalAlias
+          ? 'Musculoskeletal physiotherapy and manual joint care for lumbar spine pain, cervical disc bulge, sports sprains & posture alignment across Mira Road, Vasai & Surat.'
+          : isNestedOrthoAlias
+          ? 'Clinical guide to orthopaedic conditions treated at Dr. Jha Centre: back pain, sciatica, knee osteoarthritis, frozen shoulder & tennis elbow in Mira Road, Vasai & Surat.'
+          : 'Evidence-based physiotherapy & acupuncture for sciatica, slip disc, cervical spondylosis, frozen shoulder, knee arthritis & sports injuries across Mira Road, Vasai, and Surat.'}
         keywords="sciatica pain treatment mira road, slip disc physiotherapy vasai, frozen shoulder acupuncture surat, knee osteoarthritis rehabilitation, cervical spondylosis clinic mumbai, dr jha physiotherapy"
         canonicalUrl="https://drjhaphysio.in/orthopaedic-conditions"
         structuredData={createConditionPillarSchema({

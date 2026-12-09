@@ -55,8 +55,9 @@ export default function About() {
   return (
     <PageContainer>
       <SEO
-        title="About Dr. Pranab Jha & Clinical Philosophy | Dr. Jha Centre"
-        description="Learn about Dr. Pranab Jha, our clinical team, and our evidence-based multi-disciplinary physiotherapy and acupuncture approach."
+        title="About Dr. Pranab Jha & Clinical Team | Best Physiotherapist | Dr. Jha Centre"
+        description="Meet Dr. Pranab Jha and our physiotherapy & acupuncture clinical team serving Mira Road, Vasai, and Surat with evidence-based spine, neuro & joint rehabilitation."
+        keywords="about dr pranab jha, best physiotherapist mira road vasai surat, dr jha physiotherapy clinical team, anupam jha, shweta jha, samta salecha, acupuncture specialist"
         canonicalUrl="https://drjhaphysio.in/about"
         structuredData={aboutStructuredData}
       />

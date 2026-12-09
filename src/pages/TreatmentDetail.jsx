@@ -65,6 +65,7 @@ export default function TreatmentDetail() {
       <SEO
         title={treatment.pageTitle}
         description={treatment.metaDescription}
+        keywords={treatment.keywords || `${treatment.name.toLowerCase()}, physiotherapy, medical acupuncture, mira road, vasai, surat, dr jha centre`}
         canonicalUrl={`https://drjhaphysio.in/treatments/${treatment.slug}`}
         structuredData={treatmentStructuredData}
       />

@@ -1,4 +1,5 @@
 import React from 'react'
+import { useLocation } from 'react-router-dom'
 import PageContainer from '../components/layout/PageContainer'
 import SEO from '../components/common/SEO'
 import Breadcrumbs from '../components/common/Breadcrumbs'
@@ -9,6 +10,8 @@ import { CLINIC_ORGANIZATION, createBreadcrumbSchema } from '../utils/seoStructu
 
 export default function Resources() {
   const { currentBranch } = useBranchContext()
+  const { pathname } = useLocation()
+  const isResourcesPath = pathname.startsWith('/resources')
 
   const structuredData = {
     '@context': 'https://schema.org',
@@ -39,8 +42,15 @@ export default function Resources() {
   return (
     <PageContainer>
       <SEO
-        title="Clinical Blogs & Patient Knowledge Centre | Dr. Jha Physiotherapy"
-        description="Clinician-authored condition guides, physiotherapy recovery tips, and educational articles to help you understand your recovery."
+        title={isResourcesPath
+          ? 'Patient Resources & Clinical Recovery Guides | Dr. Jha Physiotherapy'
+          : 'Clinical Blogs & Patient Knowledge Centre | Dr. Jha Physiotherapy'}
+        description={isResourcesPath
+          ? 'Patient education resources, clinical recovery guides & physiotherapy self-care articles by Dr. Pranab Jha across Mira Road, Vasai & Surat.'
+          : 'Clinician-authored physiotherapy blogs, pain recovery guides & acupuncture articles by Dr. Jha Centre across Mira Road, Vasai & Surat.'}
+        keywords={isResourcesPath
+          ? 'physiotherapy patient resources, clinical recovery guides, dr jha patient education mira road vasai surat'
+          : 'physiotherapy blogs, back pain sciatica recovery guides, dr jha clinical blogs mira road vasai surat'}
         canonicalUrl="https://drjhaphysio.in/blogs"
         structuredData={structuredData}
       />

@@ -6,7 +6,8 @@ export const resources = [
     readTime: '6 min read',
     date: 'Updated September 2026',
     pageTitle: 'Understanding Back Pain: Clinical Guide | Dr. Jha Centre',
-    metaDescription: 'Comprehensive patient guide to understanding acute vs chronic back pain, biomechanical causes, red flags, and conservative recovery.',
+    metaDescription: 'Clinician guide to understanding back pain: lumbar muscle strain vs disc bulge, red flags, active movement recovery & physiotherapy care at Dr. Jha Centre.',
+    keywords: 'understanding back pain, lower back pain guide, lumbar disc physiotherapy, back pain treatment mira road vasai surat, dr jha blogs',
     summary: 'A clinician-written guide exploring what actually happens when your back hurts, how to distinguish muscle strain from disc issues, and why structured rehabilitation outlasts passive rest.',
     sections: [
       {
@@ -30,7 +31,8 @@ export const resources = [
     readTime: '5 min read',
     date: 'Updated September 2026',
     pageTitle: 'Understanding Sciatica: Causes & Solutions | Dr. Jha Centre',
-    metaDescription: 'Learn about sciatic nerve compression, common triggers like piriformis syndrome and disc bulges, and active physical therapy protocols.',
+    metaDescription: 'Learn about sciatica nerve compression, piriformis triggers, disc bulges & non-surgical physiotherapy + acupuncture relief at Dr. Jha Centre.',
+    keywords: 'understanding sciatica, sciatica nerve pain guide, piriformis disc bulge physio, sciatica acupuncture mira road vasai surat',
     summary: 'A clear clinical breakdown of sciatic nerve pathways, warning signs, and evidence-based conservative physical therapy strategies.',
     sections: [
       {
@@ -49,8 +51,9 @@ export const resources = [
     category: 'PATIENT EDUCATION',
     readTime: '4 min read',
     date: 'Updated September 2026',
-    pageTitle: 'When to Consult a Physiotherapist | Dr. Jha Centre',
-    metaDescription: 'Recognize the key physical warning signs that indicate you should consult a licensed physiotherapist rather than waiting.',
+    pageTitle: 'When to Consult a Physiotherapist | Early Signs Guide | Dr. Jha Centre',
+    metaDescription: 'Recognize the key physical warning signs indicating when to consult a licensed physiotherapist instead of delaying care across Mira Road, Vasai & Surat.',
+    keywords: 'when to see a physiotherapist, physiotherapy warning signs, early pain assessment guide, best physiotherapist mira road vasai surat',
     summary: 'Practical guidance to help you recognize when persistent stiffness, recurring pain, or joint clicking warrants early clinical assessment.',
     sections: [
       {
@@ -70,7 +73,8 @@ export const resources = [
     readTime: '7 min read',
     date: 'Updated October 2026',
     pageTitle: 'How to Choose the Best Physiotherapist in Mira Road | Dr. Jha Centre',
-    metaDescription: 'A practical Mira Road guide to checking physiotherapy credentials, assessment quality, treatment fit, clinic access, and follow-up care.',
+    metaDescription: 'Step-by-step Mira Road guide to evaluating the best physiotherapist: clinical credentials, diagnostic assessment, neuro rehab experience & clinic access.',
+    keywords: 'how to choose best physiotherapist in mira road, best physiotherapist mira road, physiotherapy clinic comparison mira road east, dr jha mira road',
     summary: 'Use this practical checklist to compare physiotherapy clinics in Mira Road and choose care that is qualified, transparent, and matched to your goals.',
     sections: [
       {

@@ -264,11 +264,22 @@ export default function SystemicConditions() {
     return () => observer.disconnect()
   }, [sections])
 
+  const isHealthAlias = location.pathname === '/systemic-health-conditions'
+  const isNestedSystemicAlias = location.pathname === '/conditions/systemic-conditions'
+
   return (
     <PageContainer>
       <SEO
-        title="Women's Health, Respiratory Rehab & Systemic Care | Dr. Jha (Mira Road, Vasai, Surat)"
-        description="Integrative physiotherapy & acupuncture supportive care for PCOS, pelvic floor rehab, asthma, COPD, chronic fatigue & metabolic health across Mira Road, Vasai, and Surat."
+        title={isHealthAlias
+          ? "Systemic Health Conditions & Integrative Physiotherapy | Dr. Jha Centre"
+          : isNestedSystemicAlias
+          ? "Systemic Conditions Directory | Women's Health & Pulmonary Rehab | Dr. Jha"
+          : "Women's Health, Respiratory Rehab & Systemic Care | Dr. Jha (Mira Road, Vasai, Surat)"}
+        description={isHealthAlias
+          ? 'Supportive systemic health physiotherapy and medical acupuncture for metabolic fatigue, cardiac recovery & respiratory wellness across Mira Road, Vasai & Surat.'
+          : isNestedSystemicAlias
+          ? "Directory of systemic conditions treated at Dr. Jha Centre including PCOS, pelvic floor dysfunction, asthma, COPD & post-ICU recovery in Mira Road, Vasai & Surat."
+          : "Integrative physiotherapy & acupuncture supportive care for PCOS, pelvic floor rehab, asthma, COPD, chronic fatigue & metabolic health across Mira Road, Vasai, and Surat."}
         keywords="PCOS supportive acupuncture mira road, pelvic floor physiotherapy vasai, asthma respiratory rehabilitation surat, chronic fatigue syndrome clinic, post icu physiotherapy mumbai, dr jha clinic"
         canonicalUrl="https://drjhaphysio.in/systemic-conditions"
         structuredData={createConditionPillarSchema({

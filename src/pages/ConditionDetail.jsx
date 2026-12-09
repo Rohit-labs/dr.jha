@@ -111,6 +111,7 @@ export default function ConditionDetail() {
       <SEO
         title={condition.pageTitle}
         description={condition.metaDescription}
+        keywords={condition.keywords}
         canonicalUrl={`https://drjhaphysio.in/conditions/${condition.slug}`}
         structuredData={conditionStructuredData}
       />

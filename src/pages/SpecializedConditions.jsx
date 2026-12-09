@@ -282,11 +282,22 @@ export default function SpecializedConditions() {
     return () => observer.disconnect()
   }, [sections])
 
+  const isWellnessAlias = location.pathname === '/wellness-conditions'
+  const isNestedSpecializedAlias = location.pathname === '/conditions/specialized-conditions'
+
   return (
     <PageContainer>
       <SEO
-        title="Cosmetic Acupuncture, Vertigo & Wellness Care | Dr. Jha (Mira Road, Vasai, Surat)"
-        description="Specialized acupuncture & physiotherapy supportive care for skin rejuvenation, acne, hair fall, vertigo, tinnitus, and posture alignment across Mira Road, Vasai, and Surat."
+        title={isWellnessAlias
+          ? 'Wellness Conditions | Facial Acupuncture, Posture & Hair Care | Dr. Jha'
+          : isNestedSpecializedAlias
+          ? 'Specialized Conditions Directory | Vertigo, Tinnitus & Aesthetic Care | Dr. Jha'
+          : 'Cosmetic Acupuncture, Vertigo & Wellness Care | Dr. Jha (Mira Road, Vasai, Surat)'}
+        description={isWellnessAlias
+          ? 'Holistic wellness acupuncture and posture physiotherapy for facial toning, hair fall, migraine relief & stress balance across Mira Road, Vasai & Surat.'
+          : isNestedSpecializedAlias
+          ? 'Explore specialized conditions treated at Dr. Jha Centre including vestibular vertigo, tinnitus, cosmetic facial acupuncture & ergonomics in Mira Road, Vasai & Surat.'
+          : 'Specialized acupuncture & physiotherapy supportive care for skin rejuvenation, acne, hair fall, vertigo, tinnitus, and posture alignment across Mira Road, Vasai, and Surat.'}
         keywords="cosmetic acupuncture mira road, facial rejuvenation vasai, vertigo vestibular physiotherapy surat, tinnitus supportive acupuncture, hair fall acupuncture, posture correction mumbai"
         canonicalUrl="https://drjhaphysio.in/specialized-conditions"
         structuredData={createConditionPillarSchema({

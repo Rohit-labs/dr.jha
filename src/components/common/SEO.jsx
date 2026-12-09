@@ -7,6 +7,8 @@ export default function SEO({
   title = 'Dr. Jha Physiotherapy & Acupuncture Centre | Mira Road • Vasai • Surat',
   description = 'Evidence-based physiotherapy, rehabilitation, and medical acupuncture care across Mira Road, Vasai, and Surat. Personalized treatment plans for pain-free living.',
   keywords = 'physiotherapy clinic, medical acupuncture, stroke rehabilitation, sciatica treatment, slip disc, bell palsy, frozen shoulder, knee pain, mira road, vasai, surat, dr pranab jha',
+  geoRegion = 'IN-MH;IN-GJ',
+  geoPlacename = 'Mira Road, Thane, Vasai, Surat',
   robots = 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1',
   canonicalUrl,
   ogType = 'website',
@@ -21,6 +23,8 @@ export default function SEO({
       title,
       description,
       keywords,
+      geoRegion,
+      geoPlacename,
       robots,
       canonicalUrl,
       ogType,
@@ -54,8 +58,8 @@ export default function SEO({
     setMeta('name', 'author', 'Dr. Pranab Jha, PT')
 
     // Local Geo SEO Tags for Mumbai MMR & Gujarat
-    setMeta('name', 'geo.region', 'IN-MH;IN-GJ')
-    setMeta('name', 'geo.placename', 'Thane, Palghar, Surat')
+    setMeta('name', 'geo.region', geoRegion)
+    setMeta('name', 'geo.placename', geoPlacename)
 
     // 3. Open Graph Tags
     setMeta('property', 'og:title', title)
@@ -107,7 +111,7 @@ export default function SEO({
       const el = document.getElementById(SCRIPT_ID)
       if (el) el.remove()
     }
-  }, [title, description, keywords, robots, canonicalUrl, ogType, ogImage, structuredData])
+  }, [title, description, keywords, geoRegion, geoPlacename, robots, canonicalUrl, ogType, ogImage, structuredData])
 
   return null
 }

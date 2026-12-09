@@ -57,6 +57,8 @@ const renderHead = (route, seo, { includeCanonical = true, includeFallbackSchema
   const title = seo?.title || 'Dr. Jha Physiotherapy & Acupuncture Centre | Mira Road • Vasai • Surat'
   const description = seo?.description || 'Evidence-based physiotherapy, rehabilitation, and medical acupuncture care across Mira Road, Vasai, and Surat.'
   const keywords = seo?.keywords || ''
+  const geoRegion = seo?.geoRegion || 'IN-MH;IN-GJ'
+  const geoPlacename = seo?.geoPlacename || 'Mira Road, Thane, Vasai, Surat'
   const canonicalUrl = seo?.canonicalUrl || `${siteUrl}${route}`
   const ogType = seo?.ogType || 'website'
   const ogImage = toAbsoluteSiteUrl(seo?.ogImage || 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=1200&auto=format&fit=crop&q=85')
@@ -78,6 +80,8 @@ const renderHead = (route, seo, { includeCanonical = true, includeFallbackSchema
     `<title>${escapeAttribute(title)}</title>`,
     `<meta name="description" content="${escapeAttribute(description)}" />`,
     keywords ? meta('name', 'keywords', keywords) : '',
+    meta('name', 'geo.region', geoRegion),
+    meta('name', 'geo.placename', geoPlacename),
     includeCanonical ? `<link rel="canonical" href="${escapeAttribute(canonicalUrl)}" />` : '',
     meta('property', 'og:title', title),
     meta('property', 'og:description', description),
@@ -97,8 +101,10 @@ const renderHead = (route, seo, { includeCanonical = true, includeFallbackSchema
 const renderDocument = (route, page, options = {}) => {
   let html = template
     .replace(/<title>[\s\S]*?<\/title>/, '')
-    .replace(/<meta name="description" content="[^"]*" \/>/, '')
-    .replace(/<meta name="keywords" content="[^"]*" \/>/, '')
+    .replace(/<meta name="description" content="[^"]*"\s*\/?>/, '')
+    .replace(/<meta name="keywords" content="[^"]*"\s*\/?>/, '')
+    .replace(/<meta name="geo\.region" content="[^"]*"\s*\/?>/, '')
+    .replace(/<meta name="geo\.placename" content="[^"]*"\s*\/?>/, '')
     .replace('<div id="root"></div>', `<div id="root">${page.html}</div>`)
 
   if (options.noindex) {

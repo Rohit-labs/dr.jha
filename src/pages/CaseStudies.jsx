@@ -39,8 +39,9 @@ export default function CaseStudies() {
   return (
     <PageContainer>
       <SEO
-        title="Real Recovery Stories & Case Studies | Dr. Jha Centre"
-        description="Explore real patient rehabilitation journeys and functional recovery milestones achieved at Dr. Jha Centre across Mira Road, Vasai, and Surat."
+        title="Real Recovery Stories & Case Studies | Dr. Jha Physiotherapy Centre"
+        description="Explore verified patient recovery case studies across back pain, knee sports injuries & neurological rehabilitation at Dr. Jha clinics in Mira Road, Vasai & Surat."
+        keywords="physiotherapy case studies, patient recovery stories dr jha, back pain knee neuro rehab results, mira road vasai surat physiotherapy outcomes"
         canonicalUrl="https://drjhaphysio.in/case-studies"
         structuredData={structuredData}
       />
