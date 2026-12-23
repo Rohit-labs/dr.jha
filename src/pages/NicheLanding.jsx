@@ -39,8 +39,8 @@ export default function NicheLanding({ slug }) {
   const branch = {
     slug: 'mira-road',
     name: 'Mira Road',
-    address: 'Shop 12-14, Green Heritage, Near Shanti Park',
-    city: 'Mira Road East, Thane',
+    address: 'B-06 001, Sector 10, Shanti Nagar, beside Swami Narayan Temple',
+    city: 'Mira Road East, Mira Bhayandar',
     state: 'Maharashtra',
     pincode: '401107',
     phone: '+91 91460 36559',
@@ -55,7 +55,7 @@ export default function NicheLanding({ slug }) {
         description={niche.description}
         keywords={niche.keywords}
         geoRegion="IN-MH"
-        geoPlacename="Mira Road East, Thane, Maharashtra"
+        geoPlacename="Mira Road East, Mira Bhayandar, Maharashtra"
         canonicalUrl={`https://drjhaphysio.in/${slug}`}
         structuredData={createBranchClinicSchema(branch)}
       />

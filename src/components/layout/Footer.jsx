@@ -83,7 +83,7 @@ export default function Footer() {
               <li>
                 <Link to="/mira-road" className="hover:text-white transition-colors block">
                   <strong className="text-white block font-semibold">Mira Road</strong>
-                  <span className="text-[11px] text-stone-400">Green Heritage, Shanti Park • Thane</span>
+                  <span className="text-[11px] text-stone-400">Sector 10, Shanti Nagar • Mira Bhayandar</span>
                 </Link>
               </li>
               <li>

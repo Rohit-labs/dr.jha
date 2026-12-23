@@ -42,7 +42,7 @@ export default function LocationSelector() {
           : 'Find our nearest physiotherapy and medical acupuncture clinic location in Mira Road East (Thane), Vasai West (Palghar), and Vesu (Surat).'}
         keywords={isBranchesRoute
           ? 'physiotherapy branches, dr jha clinic branches mira road vasai surat, physiotherapy centre near me, branch timings phone numbers'
-          : 'physiotherapy clinic locations, best physiotherapist mira road vasai surat, dr jha clinic addresses, green heritage mira road, sai arcade vasai, vesu surat'}
+          : 'physiotherapy clinic locations, best physiotherapist mira road vasai surat, dr jha clinic addresses, shanti nagar mira road, sai arcade vasai, vesu surat'}
         canonicalUrl="https://drjhaphysio.in/locations"
         structuredData={structuredData}
       />

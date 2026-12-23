@@ -62,7 +62,7 @@ function LocationSchematic() {
           </div>
           <div>
             <span className="text-xs font-bold text-[#064C3B]">Mira Road</span>
-            <span className="text-[10px] text-stone-500 block">Green Heritage • Thane (MMR)</span>
+            <span className="text-[10px] text-stone-500 block">Shanti Nagar • Mira Bhayandar</span>
           </div>
           <span className="text-[10px] font-bold text-[#064C3B] bg-[#064C3B]/10 px-2 py-0.5 rounded-full">
             Flagship
@@ -136,7 +136,7 @@ export default function OurBranches() {
                   <div className="flex items-start gap-3">
                     <MapPin className="w-4 h-4 text-[#E5A500] shrink-0 mt-0.5" />
                     <address className="not-italic leading-relaxed text-stone-300">
-                      Shop 12-14, Green Heritage, Near Shanti Park, Mira Road East, Thane, Maharashtra 401107
+                      B-06 001, Sector 10, Shanti Nagar, Mira Road East, beside Swami Narayan Temple, Mira Bhayandar, Maharashtra 401107
                     </address>
                   </div>
 

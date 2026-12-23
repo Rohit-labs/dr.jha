@@ -316,7 +316,7 @@ export default function Terms() {
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
                   <div className="p-3.5 rounded-2xl bg-white border border-stone-200/80">
                     <strong className="text-xs font-semibold text-stone-900 block">Mira Road (Flagship)</strong>
-                    <span className="text-[11px] text-stone-500 block mt-0.5">Green Heritage, Shanti Park, Mira Road East, Thane 401107</span>
+                    <span className="text-[11px] text-stone-500 block mt-0.5">B-06 001, Sector 10, Shanti Nagar, Mira Road East, beside Swami Narayan Temple, Mira Bhayandar 401107</span>
                   </div>
                   <div className="p-3.5 rounded-2xl bg-white border border-stone-200/80">
                     <strong className="text-xs font-semibold text-stone-900 block">Vasai Centre</strong>

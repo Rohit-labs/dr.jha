@@ -77,8 +77,8 @@ export const CLINIC_ORGANIZATION = {
       'priceRange': '₹₹',
       'address': {
         '@type': 'PostalAddress',
-        'streetAddress': 'Shop 12-14, Green Heritage, Near Shanti Park',
-        'addressLocality': 'Mira Road East, Thane',
+        'streetAddress': 'B-06 001, Sector 10, Shanti Nagar, beside Swami Narayan Temple',
+        'addressLocality': 'Mira Road East, Mira Bhayandar',
         'addressRegion': 'Maharashtra',
         'postalCode': '401107',
         'addressCountry': 'IN'

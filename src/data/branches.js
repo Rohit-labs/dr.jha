@@ -20,14 +20,14 @@ export const branches = [
       line1: 'Dr. Jha Physiotherapy',
       line2: 'Best Physiotherapist in Mira Road'
     },
-    city: 'Mira Road East, Thane',
+    city: 'Mira Road East, Mira Bhayandar',
     state: 'Maharashtra',
     pincode: '401107',
-    address: 'Shop 12-14, Green Heritage, Near Shanti Park',
-    fullAddress: 'Shop 12-14, Green Heritage, Near Shanti Park, Mira Road East, Thane 401107, Maharashtra',
-    landmark: 'Opposite Shanti Park complex',
+    address: 'B-06 001, Sector 10, Shanti Nagar',
+    fullAddress: 'B-06 001, Sector 10, Shanti Nagar, Mira Road East, beside Swami Narayan Temple, Mira Bhayandar, Maharashtra 401107',
+    landmark: 'Beside Swami Narayan Temple',
     transitInfo: '5 minutes by auto from Mira Road Railway Station East. Accessible via Western Express Highway.',
-    parking: 'Convenient ground-level visitor parking available near Green Heritage.',
+    parking: 'Convenient visitor parking available near Sector 10, Shanti Nagar.',
     phone: '+91 91460 36559',
     secondaryPhone: '+91 74983 13922',
     socials: {
@@ -124,7 +124,7 @@ export const branches = [
       },
       {
         question: 'Is parking available near the Mira Road branch?',
-        answer: 'Yes, convenient ground-level visitor parking is accessible around the Green Heritage and Shanti Park complex.'
+        answer: 'Yes, convenient visitor parking is accessible near Sector 10, Shanti Nagar, beside Swami Narayan Temple.'
       },
       {
         question: 'Are both physiotherapy and acupuncture offered at this branch?',
@@ -137,10 +137,10 @@ export const branches = [
     ],
     seo: {
       pageTitle: 'Best Physiotherapist in Mira Road | Dr. Jha Physiotherapy & Acupuncture',
-      metaDescription: 'Consult the best physiotherapist in Mira Road East at Dr. Jha Physiotherapy & Acupuncture near Shanti Park for back pain, sciatica, knee pain & stroke neuro rehab.',
-      keywords: 'best physiotherapist in mira road, physiotherapist mira road, physiotherapy clinic mira road east, dr jha physiotherapy mira road, medical acupuncture mira road, back pain sciatica treatment mira road, shanti park mira road',
+      metaDescription: 'Consult the best physiotherapist in Mira Road East at Dr. Jha Physiotherapy & Acupuncture in Sector 10, Shanti Nagar (beside Swami Narayan Temple) for back pain, sciatica, knee pain & stroke neuro rehab.',
+      keywords: 'best physiotherapist in mira road, physiotherapist mira road, physiotherapy clinic mira road east, dr jha physiotherapy mira road, medical acupuncture mira road, back pain sciatica treatment mira road, shanti nagar mira road, sector 10 shanti nagar mira road',
       geoRegion: 'IN-MH',
-      geoPlacename: 'Mira Road East, Thane, Maharashtra',
+      geoPlacename: 'Mira Road East, Mira Bhayandar, Maharashtra',
       canonicalUrl: 'https://drjhaphysio.in/mira-road'
     }
   },

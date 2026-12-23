@@ -20,7 +20,7 @@ export default function LocationSchematic({ activeSlug = '', className = '' }) {
     {
       slug: 'mira-road',
       name: 'Mira Road',
-      region: 'Green Heritage • Thane (MMR)',
+      region: 'Shanti Nagar • Mira Bhayandar',
       tag: 'Flagship Centre',
       color: '#064C3B',
       isFlagship: true
